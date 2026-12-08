@@ -1,4 +1,4 @@
-# sharu
+# presumably
 
 Keep your own model of a project in one ledger, in three kinds of statement, so that you or an agent can see what is still unanswered.
 
@@ -6,30 +6,30 @@ Keep your own model of a project in one ledger, in three kinds of statement, so 
 - `will`: someone promises something
 - `is`: something is so
 
-A person can make any statement official. A `shall` or a `will` stays open until it is answered. That is the whole model: requirements, tasks, test results, time entries, risks and nonconformances are all one of the three.
+Whatever an agent writes into the ledger stands as assumed until a person says so, which is where the name comes from. A person can make any statement official. A `shall` or a `will` stays open until it is answered. That is the whole model: requirements, tasks, test results, time entries, risks and nonconformances are all one of the three.
 
 ## Try it
 
 Needs Python 3.8 or newer and nothing else. Tested on 3.11.
 
 ```
-python sharu.py init --me sam
-python sharu.py shall thing:rig/spine "The spine shall bend 90 degrees without self-intersection."
-python sharu.py will activity:spine-weights "Finish spine weight painting." --due +2d
-python sharu.py did activity:spine-weights#1 "Painted the lower spine." --mins 45 --answers me-0002:fulfils:0.5
-python sharu.py status
-python sharu.py horizon week
+python presumably.py init --me sam
+python presumably.py shall thing:rig/spine "The spine shall bend 90 degrees without self-intersection."
+python presumably.py will activity:spine-weights "Finish spine weight painting." --due +2d
+python presumably.py did activity:spine-weights#1 "Painted the lower spine." --mins 45 --answers me-0002:fulfils:0.5
+python presumably.py status
+python presumably.py horizon week
 ```
 
 Through a working day, say what you are on and note what you find. The time charts itself:
 
 ```
-python sharu.py focus source:doc/spec-rev-c "reviewing section 3" --title "System spec, rev C"
-python sharu.py note "Leak rate has no check defined."
-python sharu.py focus source:email/thermal-question "answering"
-python sharu.py focus --stop
-python sharu.py day
-python sharu.py about source:doc/spec-rev-c
+python presumably.py focus source:doc/spec-rev-c "reviewing section 3" --title "System spec, rev C"
+python presumably.py note "Leak rate has no check defined."
+python presumably.py focus source:email/thermal-question "answering"
+python presumably.py focus --stop
+python presumably.py day
+python presumably.py about source:doc/spec-rev-c
 ```
 
 ## With an agent
@@ -42,10 +42,10 @@ Pointed at a project it has not seen, the agent first writes the model it assume
 
 | File | What it is |
 |---|---|
-| [sharu.py](sharu.py) | The tool: one file, standard library only |
+| [presumably.py](presumably.py) | The tool: one file, standard library only |
 | [AGENTS.md](AGENTS.md) | How an agent operates it: the language, the rules, the commands |
 | [tests/](tests/) | `python -m unittest discover -s tests` |
-| [examples/self/](examples/self/) | The tool's own requirements, kept in its own ledger: `python sharu.py --dir examples/self status` |
+| [examples/self/](examples/self/) | The tool's own requirements, kept in its own ledger: `python presumably.py --dir examples/self status` |
 
 ## State of it
 
@@ -60,4 +60,4 @@ This repository holds the tool. It never holds a ledger of real work, and `init`
 
 ## License
 
-Not chosen yet.
+Public domain, under CC0 1.0. See [LICENSE](../LICENSE).

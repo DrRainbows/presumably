@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""sharu - one ledger of shall / will / is statements, and the gaps between them.
+"""presumably - one ledger of shall / will / is statements, and the gaps between them.
 
-Standard library only.      python sharu.py --help
+Standard library only.      python presumably.py --help
 How an agent operates it:   AGENTS.md
 
 A ledger is a folder of append-only JSON Lines files, one file per book. Four line types:
@@ -19,7 +19,7 @@ import os
 import re
 import sys
 
-NAME = "sharu"
+NAME = "presumably"
 KINDS = ("shall", "will", "is")
 HOWS = ("satisfies", "verifies", "fulfils", "flows-from", "supersedes", "contradicts", "proposes")
 DEFAULT_NEEDS = {"shall": ["satisfies", "verifies"], "will": ["fulfils"], "is": []}
@@ -950,7 +950,7 @@ def main(argv=None):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
     p = argparse.ArgumentParser(prog=NAME, description="One ledger of shall / will / is statements, and the gaps between them.")
-    p.add_argument("--dir", default=os.environ.get("SHARU_DIR", ".sharu"), help="ledger folder (default .sharu, or $SHARU_DIR)")
+    p.add_argument("--dir", default=os.environ.get("PRESUMABLY_DIR", ".presumably"), help="ledger folder (default .presumably, or $PRESUMABLY_DIR)")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     s = sub.add_parser("init", help="create a ledger")

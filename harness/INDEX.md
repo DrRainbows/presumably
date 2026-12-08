@@ -1123,13 +1123,13 @@ knew the product when it wrote the file from memory.
 - [OmniFocus](products/omnifocus.md) (thinly): actions in projects, with tags, a date before which each is hidden, a date due, and custom views
 - [OpenCode](products/opencode.md) (thinly): sessions, which can be shared by a link, and the person's configuration
 - [org-mode](products/org-mode.md) (in outline): outlines in plain text files, in which any heading can be a task with a state, dates, tags and properties
+- [presumably](products/presumably.md) (checked): one person's own model of a project, as one ledger of statements of three kinds: `shall` (something is required), `will` (someone promises somethin...
 - [Readwise](products/readwise.md) (thinly): the passages a person has marked in books, articles, documents and podcasts, each with where it came from
 - [Reclaim](products/reclaim.md) (thinly): the things a person wants time for (focused work, lunch, exercise, a weekly talk with each colleague) and the tasks waiting for a slot
 - [reMarkable](products/remarkable.md) (thinly): handwritten notebooks and marked-up documents
 - [Reminders](products/reminders.md) (thinly): lists of things to do, with a time or a place at which to be reminded
 - [RescueTime](products/rescuetime.md) (thinly): which program or website was in front of a person, minute by minute, sorted into kinds of activity
 - [Roam](products/roam.md) (thinly): notes as nested bullets, with a page for each day, and links in both directions between pages
-- [sharu](products/sharu.md) (checked): one person's own model of a project, as one ledger of statements of three kinds: `shall` (something is required), `will` (someone promises somethin...
 - [Sunsama](products/sunsama.md) (thinly): one day's plan: the tasks chosen for today, pulled from the person's other tools, each with an estimate of time
 - [Tana](products/tana.md) (thinly): nested bullets, any of which can be given a type
 - [Taskwarrior](products/taskwarrior.md) (thinly): tasks, kept on the person's own machine and worked from a command line

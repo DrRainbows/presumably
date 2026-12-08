@@ -6,7 +6,7 @@ It has three parts.
 
 - **A theory**, in [theory/](theory/README.md). Organized work is people, and now software agents, each able to hold only part of it, closing the difference between how things should be and how they are. Every tool is memory for part of that. There are thirteen claims, nine predictions, and 89 patterns. Each pattern names the forces it settles and what it looks like when it is present in the record and not doing its job.
 - **A harness**, in [harness/](harness/README.md). One file for each tool, written for an agent that has to operate the tool or read its records: 1,297 products in 20 families, from requirements databases to accounting systems. Every file asks the same things of its tool: what it is memory for, where it keeps who said what and on what basis, its words for how a mismatch ends, and the signs that it is filled in while the practice it was made for is absent.
-- **A first tool**, in [sharu/](sharu/README.md). One Python file that keeps asks, promises and reports in a plain ledger and says what is still open. The name is a working name.
+- **A first tool**, in [presumably/](presumably/README.md). One Python file that keeps asks, promises and reports in a plain ledger and says what is still open. It is called presumably because whatever an agent writes into it stands as assumed until a person says so.
 
 "A universal theory of systems engineering" is the name its owner gave to whatever the search turns up. Nothing here is finished.
 
@@ -24,7 +24,7 @@ Read [AGENTS.md](AGENTS.md) before you do anything else. It is one page. The fou
 - **To use it with the assistant you already have:** tell it to read AGENTS.md in this repository and to work that way in your project. Nothing has to be installed, and nobody else has to agree to anything.
 - **To look up a tool:** [harness/INDEX.md](harness/INDEX.md) lists every product file by family, one line each.
 - **To read the argument:** [theory/theory.md](theory/theory.md), then [theory/patterns.md](theory/patterns.md).
-- **To keep a ledger of your own work:** [sharu/README.md](sharu/README.md).
+- **To keep a ledger of your own work:** [presumably/README.md](presumably/README.md).
 - **To count what a record of statements holds:** [scripts/assess_records.py](scripts/assess_records.py).
 
 ## The idea in a few lines
@@ -43,6 +43,6 @@ Read [AGENTS.md](AGENTS.md) before you do anything else. It is one page. The fou
 - **The theory is untested.** None of the predictions has been tested. The evidence is listed in [theory/theory.md](theory/theory.md) and it is thin. Published work is cited from memory.
 - **What is not here.** The dated history of the conversation and the small modelling lab the first checks were run in are kept privately. Where a file says "the log" or "the lab", that is what it points at. "Here" and "this machine" in a harness file mean the machine it was written on.
 
-## Licence
+## License
 
-Not chosen yet.
+Public domain. Everything published here is dedicated to the public domain under [CC0 1.0](LICENSE). Copy it, change it and use it for anything, without asking and without giving credit.

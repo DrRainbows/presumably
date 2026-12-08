@@ -20,7 +20,7 @@ Every company, and every person working alone, uses some mix of tools: requireme
 
 The owner expects robots and AI to use our tools first, then to make their own, and then to be used directly, so whatever is found has to hold when today's tools are gone.
 
-The owner holds that a language model is what makes the answer usable. It can read what people say and write as statements, so one record can sit under all the tools. The order of work is theory first, then a tool that follows from it (a first one is in [../sharu](../sharu/)), then living by it: "it gets cracked right here, right now, then we live it out".
+The owner holds that a language model is what makes the answer usable. It can read what people say and write as statements, so one record can sit under all the tools. The order of work is theory first, then a tool that follows from it (a first one is in [../presumably](../presumably/)), then living by it: "it gets cracked right here, right now, then we live it out".
 
 On 2026-11-25 the owner described the next step and set the scope. The step: a harness for each tool, and all of them together worn as a glove through whatever assistant a person uses, so that the assistant moves between people, priorities, artifacts and tools. That is in [../harness](../harness/). The scope: poor use of tools is the subject. Deliberate sabotage and the theft of knowledge are out, and so is working out what any one employer is really after.
 
@@ -65,7 +65,7 @@ Related, outside this folder:
 
 - [../AGENTS.md](../AGENTS.md): what an agent takes from this repository into a project it is working in
 - [../harness](../harness/): one file per tool, written for an agent that has to operate it, with a registry of what exists and a checker (start with its README)
-- [../sharu](../sharu/): the first tool built from the theory (the name is a working name the owner rejected; none is chosen)
+- [../presumably](../presumably/): the first tool built from the theory (the owner left its name to the assistant on 2026-12-07; an earlier working name had been rejected)
 - [../scripts/assess_records.py](../scripts/assess_records.py): asks the same questions of any record of statements
 - [../scripts/third_pass_erp_acts.py](../scripts/third_pass_erp_acts.py) and [../scripts/third_pass_sysml_fields.py](../scripts/third_pass_sysml_fields.py): the two checks against real tools
 
@@ -79,7 +79,8 @@ Related, outside this folder:
 
 - **Published.** The owner had everything except the log and the lab put in a public repository. Rule 12 above follows from that.
 - **The first files now speak to an arriving agent.** [../README.md](../README.md) and [../AGENTS.md](../AGENTS.md) say what to take into a project and when to open a harness file. They are written from the three trials below and have not themselves been tried.
-- **Waiting for the owner:** the three candidate patterns of 2026-11-26 and two more from the trials (a limit on what may wait for one person's yes; a standing for a person's words that reached the record as someone's paraphrase), a name for the tool, and a licence.
+- **Three things the owner left to the assistant.** The licence: the most permissive there is, so everything published is in the public domain under CC0 1.0. The repository's name, which stays as it was. The first tool's name, which is now presumably, after the standing of whatever an agent writes into it.
+- **Waiting for the owner:** the three candidate patterns of 2026-11-26 and two more from the trials (a limit on what may wait for one person's yes; a standing for a person's words that reached the record as someone's paraphrase).
 
 ## Where things stood on 2026-12-04
 

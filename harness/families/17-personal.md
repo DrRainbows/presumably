@@ -105,7 +105,7 @@ The calendar as a task list. The inbox as a filing cabinet. A time tracker insta
 
 ## Without it
 
-The paper notebook is the baseline, and one person's asks, promises and reports are the smallest plain record there is. This project's own tool, [sharu](../products/sharu.md), is that record in three kinds of statement. What stays whatever holds it: a reminder at a time, search, and the person's own practice.
+The paper notebook is the baseline, and one person's asks, promises and reports are the smallest plain record there is. This project's own tool, [presumably](../products/presumably.md), is that record in three kinds of statement. What stays whatever holds it: a reminder at a time, search, and the person's own practice.
 
 ## A member with no harness
 

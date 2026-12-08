@@ -159,7 +159,7 @@ None of these has been tested, and predictions 7 and 9 have one small case each.
 ## Evidence so far
 
 1. **Two tools read at the level of record types** (2026-11-15 to 18). ERPNext's 84 official record types sorted into the acts with two left over, and 23 of 58 statement types store how much of the statement has been answered. The SysML v2 interface holds the content of statements (requirement, satisfy, verify) and none of the envelope (who, when, status). One rater. Scripts in [../scripts](../scripts/); numbers in the log.
-2. **A prototype** ([../sharu](../sharu/)) that imports the lab's seven-requirement model and reports the same two open requirements as an independent script.
+2. **A prototype** ([../presumably](../presumably/)) that imports the lab's seven-requirement model and reports the same two open requirements as an independent script.
 3. **22 vendors' own pages** read on 2026-11-23 ([tools.md](tools.md)). Most name capabilities that belong to a neighboring family, and 14 name AI or agents.
 4. **A first check of the four exits**, from the assistant's memory of the standard codes of six kinds of system (table below). To be redone from each system's own documentation.
 5. **The owner's account of their own workplaces.** One person and a few places: a lead, not evidence.
@@ -276,7 +276,7 @@ This is the later part of the owner's forecast (the assistant uses our tools, th
 | Who stands behind a statement, and who may decide | stays with people for as long as people hold the wants (claims 2 and 8) |
 | A record that two parties who do not trust each other both accept | stays as a need, and cannot live inside one party's assistant |
 
-The owner's expectation, put as a claim that can be tested: a description of a tool that is good enough to operate it in every case is good enough to do without it, except for the last four rows. Each harness now has a heading "Without it" that says which rows apply to that tool. One small case exists in this project: the plain ledger in [../sharu](../sharu/) reported the same two open requirements as the modelling tool's own script, without the modelling tool (evidence 2).
+The owner's expectation, put as a claim that can be tested: a description of a tool that is good enough to operate it in every case is good enough to do without it, except for the last four rows. Each harness now has a heading "Without it" that says which rows apply to that tool. One small case exists in this project: the plain ledger in [../presumably](../presumably/) reported the same two open requirements as the modelling tool's own script, without the modelling tool (evidence 2).
 
 ## Assessing a situation and contributing to it (added 2026-12-04)
 
@@ -292,7 +292,7 @@ The parts of an assessment are in this record already, written separately.
 |---|---|---|
 | One item in front of a person | five questions: what it answers, who asked and may they, what is promised, what is reported and on what basis, what is open and which exit it is heading for | [../harness/README.md](../harness/README.md) |
 | One tool | where it keeps each of the six things, its words for the exits, and the signs that it is filled in while the practice is absent | each file in [../harness/products](../harness/products/) |
-| One person against the shared record | what is open, overdue, contradicted, assumed, or resting on a file that has changed; what the person has not seen | `status` and `diff` in [../sharu](../sharu/) |
+| One person against the shared record | what is open, overdue, contradicted, assumed, or resting on a file that has changed; what the person has not seen | `status` and `diff` in [../presumably](../presumably/) |
 | A whole project's records | the readings of 2026-12-02 and 2026-12-04, made by hand | the log |
 | Any setting | the five things that change with scale: who holds the loops, who has authority, what is conserved, who may read, what keeps the resources arriving | "What changes with scale and setting" above |
 
@@ -363,7 +363,7 @@ For any setting the assistant can reach with one person's access (a software pro
 | What to read for | the claims, the exits, the six things, 89 patterns with their hollow forms | |
 | How to read each tool | 1,297 product files and 20 family files | checks against real installations; signs for records that agents write; something that tells an agent when to open a file |
 | Counting | [../scripts/assess_records.py](../scripts/assess_records.py) | loops followed across records, with their ages and exits |
-| A record of one's own | the first tool, in [../sharu](../sharu/) | the check of words against their source; a limit on what is assumed; the promise before the doing |
+| A record of one's own | the first tool, in [../presumably](../presumably/) | the check of words against their source; a limit on what is assumed; the promise before the doing |
 | What to do on arriving | [../AGENTS.md](../AGENTS.md), one page, written 2026-12-07 from what the trials showed; "First contact with a project" in the first tool's file for agents; the five questions | a trial of that page |
 | The person's side | | what waits on them, with a limit, answered by talking |
 | Where a setting's data is kept | a folder that git ignores, in the person's local copy | a fixed place and form |

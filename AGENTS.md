@@ -42,7 +42,7 @@ The exits: the report was wrong; the thing gets fixed; the ask gets changed; som
 |---|---|
 | Always | this page, and "The theory in ten lines" in [harness/README.md](harness/README.md) (half a page) |
 | A tool is in play | its product file, or its family file |
-| The person wants a ledger kept | [sharu/AGENTS.md](sharu/AGENTS.md). Use that tool, and do not write your own |
+| The person wants a ledger kept | [presumably/AGENTS.md](presumably/AGENTS.md). Use that tool, and do not write your own |
 | You are asked how a whole project stands | "The questions, the same in every setting" in [theory/theory.md](theory/theory.md), and [scripts/assess_records.py](scripts/assess_records.py) for the counting |
 | You are asked why | [theory/theory.md](theory/theory.md), and a pattern by its id in [theory/patterns.md](theory/patterns.md) |
 

@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-import sharu  # noqa: E402
+import presumably  # noqa: E402
 
 XMI = """<?xml version="1.0" encoding="UTF-8"?>
 <xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001"
@@ -35,15 +35,15 @@ XMI = """<?xml version="1.0" encoding="UTF-8"?>
 def run(d, *args):
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
-        sharu.main(["--dir", d] + list(args))
+        presumably.main(["--dir", d] + list(args))
     return buf.getvalue()
 
 
-class SharuTest(unittest.TestCase):
+class PresumablyTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = self.tmp.name
-        self.d = os.path.join(self.root, ".sharu")
+        self.d = os.path.join(self.root, ".presumably")
         run(self.d, "init", "--me", "sam")
 
     def tearDown(self):

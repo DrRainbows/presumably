@@ -1,6 +1,6 @@
-# Sharu: instructions for an agent
+# Presumably: instructions for an agent
 
-Someone has pointed you at this repository because they want you to keep their model of their work. This file says what that means and how to do it. The tool is `sharu.py` in this folder (Python, standard library only).
+Someone has pointed you at this repository because they want you to keep their model of their work. This file says what that means and how to do it. The tool is `presumably.py` in this folder (Python, standard library only). Its name is a rule for you: what you write stands as assumed until the person says so.
 
 ## What you are for
 
@@ -122,35 +122,35 @@ If you can open the source yourself, read it. Write what it states into the shar
 ## Commands
 
 ```
-python sharu.py init --me NAME                      create a ledger in .sharu (use --dir or $SHARU_DIR for another place)
+python presumably.py init --me NAME                      create a ledger in .presumably (use --dir or $PRESUMABLY_DIR for another place)
 
-python sharu.py shall SUBJECT "text" [--due D] [--needs satisfies,verifies]
-python sharu.py will  SUBJECT "text" [--due D]
-python sharu.py is    SUBJECT "text"
-python sharu.py did   SUBJECT "text" --mins N       or --start T --end T
+python presumably.py shall SUBJECT "text" [--due D] [--needs satisfies,verifies]
+python presumably.py will  SUBJECT "text" [--due D]
+python presumably.py is    SUBJECT "text"
+python presumably.py did   SUBJECT "text" --mins N       or --start T --end T
       common options: --by NAME  --answers ID:HOW[:FRACTION]  --basis REF  --conf 0.7
                       --readers me|team|org|public  --assumed  --book BOOK
                       --here   (it comes from what is in focus)
 
-python sharu.py focus SUBJECT ["doing what"] [--title T] [--where REF] [--for ID] [--at 09:15]
-python sharu.py focus --stop                        nothing is in focus any more
-python sharu.py focus                               show what is in focus
-python sharu.py note "insight" [--about SUBJECT]    recorded as coming from what is in focus
-python sharu.py about SUBJECT                       time spent and statements held on one subject
-python sharu.py day [--date D]                      the day in order, with totals
+python presumably.py focus SUBJECT ["doing what"] [--title T] [--where REF] [--for ID] [--at 09:15]
+python presumably.py focus --stop                        nothing is in focus any more
+python presumably.py focus                               show what is in focus
+python presumably.py note "insight" [--about SUBJECT]    recorded as coming from what is in focus
+python presumably.py about SUBJECT                       time spent and statements held on one subject
+python presumably.py day [--date D]                      the day in order, with totals
 
-python sharu.py link ID HOW ID [--frac F]           one existing statement answers another
-python sharu.py decide official|withdrawn|accepted ID... --by PERSON [--why "..."]
-python sharu.py saw ID... | --all BOOK              the person has seen these
+python presumably.py link ID HOW ID [--frac F]           one existing statement answers another
+python presumably.py decide official|withdrawn|accepted ID... --by PERSON [--why "..."]
+python presumably.py saw ID... | --all BOOK              the person has seen these
 
-python sharu.py status [--book B | --all-books] [--json] [--strict]
-python sharu.py horizon day|week|month|year [--date D] [--json]
-python sharu.py diff MINE THEIRS [--json]
-python sharu.py list [--book B] [--kind K] [--about PREFIX] [--standing S] [--all]
-python sharu.py show ID
-python sharu.py export team|org|public FILE
-python sharu.py import-uml FILE [--book obj]        SysML v1 model saved as UML XMI
-python sharu.py import-csv FILE [--id-col ID] [--text-col Text] [--parent-col Parent] [--about thing:system]
+python presumably.py status [--book B | --all-books] [--json] [--strict]
+python presumably.py horizon day|week|month|year [--date D] [--json]
+python presumably.py diff MINE THEIRS [--json]
+python presumably.py list [--book B] [--kind K] [--about PREFIX] [--standing S] [--all]
+python presumably.py show ID
+python presumably.py export team|org|public FILE
+python presumably.py import-uml FILE [--book obj]        SysML v1 model saved as UML XMI
+python presumably.py import-csv FILE [--id-col ID] [--text-col Text] [--parent-col Parent] [--about thing:system]
 ```
 
 Times are `today`, `tomorrow`, `+3d`, `2026-12-11`, `2026-12-11T09:30`, or `09:30` for today. Ids look like `me-0007`: the book, then a counter.

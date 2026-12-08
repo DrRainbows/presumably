@@ -226,7 +226,7 @@ These are the assistant's readings of its own recalled list. Each is a lead to c
 - **Tasks:** Todoist, Things, OmniFocus, TickTick, Microsoft To Do, Reminders, Taskwarrior, todo.txt, a bullet journal, index cards, the inbox used as a list, open browser tabs
 - **Calendar and time:** Outlook, Google Calendar, Fantastical, Calendly, Motion, Reclaim, Sunsama, Toggl, Harvest, RescueTime
 - **Reading and memory:** Readwise, Instapaper, Zotero, Anki, bookmarks
-- **Assistants a person runs themselves:** Claude Code, Codex, Gemini CLI, Cursor, Hermes Agent, Goose, Aider, OpenCode, Cline, NotebookLM, sharu (this project)
+- **Assistants a person runs themselves:** Claude Code, Codex, Gemini CLI, Cursor, Hermes Agent, Goose, Aider, OpenCode, Cline, NotebookLM, presumably (this project)
 - **The person's own record for others:** a resume, a LinkedIn profile, a portfolio, certificates and licences
 - **Frameworks:** Getting Things Done, Zettelkasten, the Eisenhower matrix, Pomodoro, personal kanban
 
@@ -361,7 +361,7 @@ What the exceptions show, as the assistant reads them: each of these things is k
 5. **The age of a mismatch.** Inside one tool, several keep a clock: a silence with an end time (Prometheus), a deferred defect with a deadline (AMOS), an exception with an expiry (Snyk, Trivy, Qualys, Archer), a weakness with a date by which it must be fixed (the known exploited vulnerabilities list). Some compare two copies on a schedule and report drift (Studio 5000's companion, FloQast, Syndeia), and one compares what is wanted with what is, without pause (Kubernetes). Where the ask sits in one tool and the report in another, nothing was found. That gap stands.
 6. **Which exit was taken and who decided.** Each trade names its own: dispositions in quality (family 11), write-off, allowance and restatement in accounts (family 15), business and system exceptions for a software robot (UiPath), "resolved in a release" and "archived until" (Sentry), a decline with its reason (DocuSign), approval with conditions (DECCS, SNAP-R), a public history of changes to a trial's aims (ClinicalTrials.gov). No words are shared across trades. That gap stands.
 7. **Attention: how many open promises one person holds.** Inside one tool: a rule that every open deal has a next step and a day (Pipedrive), hours planned against hours available (Sunsama), a list chosen afresh each morning (Microsoft To Do). Across tools, nothing. That gap stands.
-8. **Each person's own picture of what is asked of them.** The personal tools of family 17 hold it, privately and by hand. This project's own tool, [sharu](products/sharu.md), is an attempt at it. What a person is good at, in their own words, is kept in few tools (see the family 14 file).
+8. **Each person's own picture of what is asked of them.** The personal tools of family 17 hold it, privately and by hand. This project's own tool, [presumably](products/presumably.md), is an attempt at it. What a person is good at, in their own words, is kept in few tools (see the family 14 file).
 
 ### Things the first list missed, which some tool keeps
 
