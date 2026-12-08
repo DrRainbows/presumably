@@ -8,7 +8,7 @@ It has three parts.
 - **A harness**, in [harness/](harness/README.md). One file for each tool, written for an agent that has to operate the tool or read its records: 1,297 products in 20 families, from requirements databases to accounting systems. Every file asks the same things of its tool: what it is memory for, where it keeps who said what and on what basis, its words for how a mismatch ends, and the signs that it is filled in while the practice it was made for is absent.
 - **A first tool**, in [presumably/](presumably/README.md). One Python file that keeps asks, promises and reports in a plain ledger and says what is still open. It is called presumably because whatever an agent writes into it stands as assumed until a person says so.
 
-"A universal theory of systems engineering" is the name its owner gave to whatever the search turns up. Nothing here is finished.
+"A universal theory of systems engineering" is the name its owner gave to whatever the search turns up. The repository is named `presumably`, after its first tool. Nothing here is finished.
 
 ## If you are an agent and someone pointed you here
 

@@ -79,7 +79,7 @@ Related, outside this folder:
 
 - **Published.** The owner had everything except the log and the lab put in a public repository. Rule 12 above follows from that.
 - **The first files now speak to an arriving agent.** [../README.md](../README.md) and [../AGENTS.md](../AGENTS.md) say what to take into a project and when to open a harness file. They are written from the three trials below and have not themselves been tried.
-- **Three things the owner left to the assistant.** The licence: the most permissive there is, so everything published is in the public domain under CC0 1.0. The repository's name, which stays as it was. The first tool's name, which is now presumably, after the standing of whatever an agent writes into it.
+- **Three things the owner left to the assistant.** The licence: the most permissive there is, so everything published is in the public domain under CC0 1.0. The first tool's name, which is now presumably, after the standing of whatever an agent writes into it. The repository's name: the assistant first left it as it was, and later the same day the owner had the repository given the tool's name.
 - **Waiting for the owner:** the three candidate patterns of 2026-11-26 and two more from the trials (a limit on what may wait for one person's yes; a standing for a person's words that reached the record as someone's paraphrase).
 
 ## Where things stood on 2026-12-04
