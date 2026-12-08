@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Mappings and results for one's own situations (scripts/assess_records.py)
+out/

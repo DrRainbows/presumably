@@ -1,0 +1,1364 @@
+# Index of harnesses
+
+Written by index.py on 2026-12-07. Do not edit by hand; run the script again.
+
+1297 product files and 20 family files. How well each product is known: 46 checked, 49 well, 300 in outline, 902 thinly.
+"Checked" means probes passed against an installed copy. The other words say how well the assistant
+knew the product when it wrote the file from memory.
+
+## 1. Direction: where to go, and whether we are getting there ([family file](families/01-direction.md))
+
+- [Aha!](products/aha.md) (thinly): a product's plan from the top down: goals, the initiatives that serve them, releases, features, and the ideas customers sent in
+- [AlphaSense](products/alphasense.md) (thinly): a searchable collection of what companies and those who follow them have said: filings, transcripts of earnings calls, brokers' research, interview...
+- [Anaplan](products/anaplan.md) (thinly): planning models built by a company's own staff: sales territories and quotas, supply, headcount, and the financial plan they add up to
+- [Ardoq](products/ardoq.md) (thinly): as [LeanIX](products/leanix.md): an organization's applications, abilities, processes and the links among them, held as a graph
+- [Bizzdesign](products/bizzdesign.md) (thinly): models of an enterprise in a standard modelling language: its goals, processes, applications and technology, and the relations between them
+- [Bloomberg Terminal](products/bloomberg-terminal.md) (thinly): prices, news, company data and analytics for every market, as they happen; and the messages of the people who trade
+- [Board](products/board.md) (thinly): dashboards and planning models in one product
+- [Cascade](products/cascade.md) (thinly): a strategy written as a plan: areas of focus, objectives under them, projects and measures under those, each with an owner
+- [CB Insights](products/cb-insights.md) (thinly): private technology companies, their funding, and maps of who competes in each market
+- [Clarity](products/clarity.md) (thinly): as [Planview](products/planview.md): investments, their plans, money, people and standing
+- [Crayon](products/crayon.md) (thinly): as [Klue](products/klue.md): tracked changes in rivals' sites, prices, job postings and reviews, summarized into cards for the sales force
+- [Crunchbase](products/crunchbase.md) (thinly): companies, their funding rounds, their investors and their people
+- [Domo](products/domo.md) (thinly): copies of a company's data from many applications, and dashboards over them
+- [Gartner](products/gartner.md) (thinly): analysts' research on technology products and the companies that sell them: reports, comparative rankings of vendors in each category, and reviews...
+- [Janes](products/janes.md) (thinly): reference data on defense: the specifications of ships, aircraft, vehicles and weapons; what each country's forces hold; defense budgets and foreca...
+- [Jedox](products/jedox.md) (thinly): budgets, forecasts and reports, in a store of many dimensions
+- [Jira Align](products/jira-align.md) (thinly): the levels above the team's board: themes, large pieces of work and their funding, objectives, and the plan of each quarter across many teams
+- [Klue](products/klue.md) (thinly): what a company knows about each rival: changes to their sites and prices, news, and what its own salespeople heard in deals won and lost; boiled do...
+- [LeanIX](products/leanix.md) (thinly): an inventory of an organization's applications, what the business does with them, the technology under them, the interfaces between them and the pr...
+- [Looker](products/looker.md) (thinly): a model that says, in code, what each dimension and measure of a company's data is; and the reports built on it
+- [MEGA HOPEX](products/mega-hopex.md) (thinly): models of an enterprise's processes, applications and data, with its risks and controls in the same repository
+- [Metabase](products/metabase.md) (thinly): questions asked of a database and the dashboards made from them
+- [MicroStrategy](products/microstrategy.md) (thinly): governed reports and dashboards over a central model of a company's data
+- [OnePlan](products/oneplan.md) (thinly): as [Planview](products/planview.md): a portfolio with money, people and standing
+- [Oracle EPM](products/oracle-epm.md) (thinly): budgets and forecasts, the consolidated accounts of a group, reconciliations and written reports
+- [Orbus iServer](products/orbus-iserver.md) (thinly): as [Bizzdesign](products/bizzdesign.md): models of an enterprise's processes and systems
+- [Pigment](products/pigment.md) (thinly): as [Anaplan](products/anaplan.md): planning models across departments, with scenarios
+- [PitchBook](products/pitchbook.md) (thinly): private companies and the money put into them: funding rounds, buyouts and mergers, valuations, investors, funds and people
+- [Planful](products/planful.md) (thinly): budgets, forecasts and the consolidated accounts of mid-sized companies
+- [Planisware](products/planisware.md) (thinly): as [Planview](products/planview.md): a portfolio of projects with plans, money, people and gates
+- [Planview](products/planview.md) (thinly): a large organization's portfolio of programmes and projects: what each is for, its funding, the people it needs, its standing, and how it ranks aga...
+- [Power BI](products/power-bi.md) (in outline): reports and dashboards, and under them a model: tables, the relationships between them, and measures defined by formulas
+- [Productboard](products/productboard.md) (thinly): what customers have said they need, gathered from support tickets, sales calls and messages, each piece linked to the feature idea it supports; and...
+- [ProductPlan](products/productplan.md) (thinly): as [Roadmunk](products/roadmunk.md): a product plan as a shareable picture
+- [Qlik](products/qlik.md) (thinly): applications of charts over data loaded into memory by a script
+- [Quantive](products/quantive.md) (thinly): as [WorkBoard](products/workboard.md): objectives and key results with owners and progress
+- [Roadmunk](products/roadmunk.md) (thinly): a product plan drawn as bars on a timeline or as cards in lanes, with customers' feedback and a scoring of what to do first
+- [S&P Capital IQ](products/s-and-p-capital-iq.md) (thinly): companies' financial statements put into one comparable form, with their owners, deals and analysts' estimates
+- [SAP Analytics Cloud](products/sap-analytics-cloud.md) (thinly): dashboards and planning models over data held in SAP's systems
+- [ServiceNow Strategic Portfolio Management](products/servicenow-strategic-portfolio-management.md) (thinly): as [Planview](products/planview.md): requests for new work, projects, portfolios, people and money
+- [Shibumi](products/shibumi.md) (thinly): the initiatives of a large change programme, each with the benefit it promised, the stage it has reached, and the benefit actually delivered
+- [Sigma](products/sigma.md) (thinly): workbooks that look and behave like spreadsheets and run on a cloud warehouse
+- [Similarweb](products/similarweb.md) (thinly): estimates of how many people visit each website and use each application, where they come from and what else they visit
+- [Sopheon Accolade](products/sopheon-accolade.md) (thinly): new products on their way from idea to launch: each one's stage, the deliverables due at the next gate, and the decision taken at each gate
+- [Spotfire](products/spotfire.md) (thinly): analyses of large sets of measurements, with statistics
+- [Superset](products/superset.md) (thinly): charts, dashboards and saved queries over any SQL database
+- [Tableau](products/tableau.md) (in outline): workbooks of charts and dashboards, the data sources they read, and extracts of that data
+- [ThoughtSpot](products/thoughtspot.md) (thinly): a model of a company's data, and the answers people have saved
+- [Vena](products/vena.md) (thinly): budgets and forecasts, held in a central database and worked on in [Excel](products/excel.md)
+- [WorkBoard](products/workboard.md) (thinly): a large company's objectives and key results at every level, with their owners, progress and the meetings that review them
+- [Workday Adaptive Planning](products/workday-adaptive-planning.md) (thinly): budgets, forecasts and plans for staff numbers, by department and period, in versions
+
+## 2. Getting the work: market, sale, proposal, price, contract ([family file](families/02-getting-the-work.md))
+
+- [ACEIT](products/aceit.md) (thinly): a whole-life cost estimate of a defense system as a structured model: each element of the work with its method, its inputs, its spread over the yea...
+- [Adobe Acrobat Sign](products/adobe-acrobat-sign.md) (thinly): as [DocuSign](products/docusign.md): documents sent for signature, the signers, and a trail of what each did
+- [Agiloft](products/agiloft.md) (thinly): as [Icertis](products/icertis.md): contracts, clauses, approvals and duties
+- [aPriori](products/apriori.md) (thinly): what a part should cost to make, worked out from its 3D model: the process, the machine, the time, the material and the overhead, for a chosen region
+- [Bloomberg Government](products/bloomberg-government.md) (thinly): news and data for those who deal with the United States government: contract opportunities and spending, bills and regulations in progress, and dir...
+- [Configit](products/configit.md) (thinly): one model of which variants of a product are valid, used by engineering, sales and manufacturing alike
+- [Conga](products/conga.md) (thinly): document templates; the quotes, proposals and contracts generated from them; and their signature
+- [Costimator](products/costimator.md) (thinly): estimates of the time and cost to machine or fabricate a part, and the quotes made from them
+- [Deltek Vantagepoint](products/deltek-vantagepoint.md) (thinly): an architecture, engineering or consulting firm's pursuits, the projects they become, who is staffed on them, and the hours, bills and accounts
+- [DocuSign](products/docusign.md) (in outline): documents sent for signature, who must sign in what order, and what each person did and when
+- [Dovetail](products/dovetail.md) (thinly): research with customers: recordings and transcripts of interviews, the passages marked in them, the tags on those passages, and the findings drawn...
+- [Epicor CPQ](products/epicor-cpq.md) (thinly): the rules of a configurable product, shown as a 3D model that a customer adjusts in a browser
+- [Gong](products/gong.md) (thinly): recordings and transcripts of sales calls and meetings, the mail around them, and what was said in each: subjects raised, rivals named, objections,...
+- [Google Ads](products/google-ads.md) (thinly): an advertiser's campaigns, with their budgets, bids, wording and targets; and for each, what was shown, clicked and bought
+- [Google Analytics](products/google-analytics.md) (thinly): what visitors do on a website or in an application: each event with its details, grouped by visitor and visit
+- [GovDash](products/govdash.md) (thinly): a government contractor's opportunities, the solicitations broken into requirements, the company's past work, and the proposals drafted from them
+- [Govini](products/govini.md) (thinly): the United States defense market seen whole: budgets, contracts, the companies at every level of supply, and what each can make
+- [GovTribe](products/govtribe.md) (thinly): federal opportunities, awards, vendors and agencies, joined and searchable, with a pipeline for the user's own pursuits
+- [GovWin IQ](products/govwin-iq.md) (thinly): government procurements, tracked from long before they are announced: the expected scope, value and dates, who holds the present contract, the agen...
+- [HigherGov](products/highergov.md) (thinly): as [GovTribe](products/govtribe.md): contract and grant opportunities and awards, federal and state, joined and searchable
+- [HubSpot](products/hubspot.md) (thinly): contacts, companies, deals and support tickets, and for each contact a single timeline of everything that passed between them and the company: mail...
+- [HubSpot Marketing](products/hubspot-marketing.md) (thinly): mail campaigns, forms, web pages, advertisements and their results, on the same contact records that sales uses
+- [Icertis](products/icertis.md) (thinly): a large company's contracts with customers and suppliers: the text, the clauses and their approved alternatives, the duties each side took on, and...
+- [Ironclad](products/ironclad.md) (thinly): contracts from request to signature to storage, with the terms extracted from each
+- [LinkSquares](products/linksquares.md) (thinly): a company's signed contracts, with the terms of each extracted into fields that can be searched and counted
+- [Loopio](products/loopio.md) (thinly): a library of a company's approved answers to the questions customers ask in requests for proposals and security questionnaires; and each response i...
+- [Mailchimp](products/mailchimp.md) (thinly): lists of people who agreed to receive mail, the messages sent to them, and who opened, clicked, bounced or unsubscribed
+- [Marketo](products/marketo.md) (thinly): people who might buy, everything each has done (mail opened, pages visited, forms filled in), a score for each, and the campaigns sent to them
+- [Medallia](products/medallia.md) (thinly): what customers said after each dealing with a company, through any channel, and what was done about each unhappy one
+- [Meta Ads](products/meta-ads.md) (thinly): as [Google Ads](products/google-ads.md): campaigns with their audiences, budgets and pictures or videos, and their results
+- [Microsoft Dynamics 365 Sales](products/microsoft-dynamics-365-sales.md) (thinly): as [Salesforce](products/salesforce.md): organizations, people, leads and possible sales
+- [Oracle CPQ](products/oracle-cpq.md) (thinly): configuration rules, prices, quotes and their approvals
+- [Oracle CX](products/oracle-cx.md) (thinly): as [Salesforce](products/salesforce.md): customers and possible sales, with marketing, service and quoting products beside it
+- [Pipedrive](products/pipedrive.md) (thinly): deals as cards on a board, one column per stage, with the people, the organization and the planned activities on each
+- [Privia](products/privia.md) (thinly): a government contractor's pursuits and proposals: the documents of each, who has which section checked out, the reviews and their comments
+- [ProPricer](products/propricer.md) (thinly): the price of a government proposal built up from its parts: hours by kind of labour and period for each element of the work, the rates, materials a...
+- [PROS](products/pros.md) (thinly): prices, and the recommended price for each deal
+- [Qualtrics](products/qualtrics.md) (thinly): surveys, the answers to them, and a directory of the people asked with a history of what each has been sent
+- [Qvidian](products/qvidian.md) (thinly): as [Loopio](products/loopio.md): a library of content and the proposals assembled from it
+- [Responsive](products/responsive.md) (thinly): as [Loopio](products/loopio.md): a library of approved answers, and responses in progress
+- [Salesforce](products/salesforce.md) (in outline): a company's customers and its dealings with them: organizations, people, possible sales, quotes, contracts, and the calls, mail and meetings logged...
+- [Salesforce Revenue Cloud](products/salesforce-revenue-cloud.md) (thinly): products with their options and rules, price lists, discount schedules, quotes with their versions and approvals, and the contracts, renewals and b...
+- [SAP Sales Cloud](products/sap-sales-cloud.md) (thinly): as [Salesforce](products/salesforce.md): customers, people and possible sales
+- [SAP Variant Configuration](products/sap-variant-configuration.md) (thinly): a configurable product as characteristics, their allowed values and the dependencies among them; with one bill of materials and one routing that co...
+- [SEER](products/seer.md) (thinly): as [TruePlanning](products/trueplanning.md): estimates of cost, effort and schedule from parameters, with separate models for software, hardware, manufactur...
+- [Semrush](products/semrush.md) (thinly): what people search for and which sites they find: how often each phrase is searched, which sites rank for it, which advertisements rivals run, and...
+- [Sirion](products/sirion.md) (thinly): contracts, and what has happened under them since they were signed: each duty and whether it was met, service levels and the credits owed for missi...
+- [SugarCRM](products/sugarcrm.md) (thinly): as [Salesforce](products/salesforce.md): customers, people and possible sales, for mid-sized companies
+- [SurveyMonkey](products/surveymonkey.md) (thinly): surveys and their answers
+- [Tacton](products/tacton.md) (thinly): the rules of a complex product that is built to each customer's choice (a pump, a truck, a turbine), and each configuration quoted
+- [Threekit](products/threekit.md) (thinly): 3D models and materials of a configurable product, and the rules that say what can be shown together
+- [TruePlanning](products/trueplanning.md) (thinly): an estimate of what a system will cost to develop and build, made from a few parameters of each item: its weight, how hard it is to make, how much...
+- [UserTesting](products/usertesting.md) (thinly): videos of people trying to use a website, an application or a prototype, speaking their thoughts aloud, with the tasks they were given
+- [VisibleThread](products/visiblethread.md) (thinly): a solicitation broken into its single requirements, and a matrix of where the proposal answers each
+- [Vultron](products/vultron.md) (thinly): as [GovDash](products/govdash.md): solicitations, a company's past material, and proposals drafted from them
+- [XaitPorter](products/xaitporter.md) (thinly): a large document as sections in a database, each with an author, a reviewer, an approver and a state
+- [Zoho CRM](products/zoho-crm.md) (thinly): as [Salesforce](products/salesforce.md): customers, people and possible sales
+
+## 3. Needs and requirements ([family file](families/03-needs-and-requirements.md))
+
+- [Cradle](products/cradle.md) (thinly): items of user-defined types (requirements, functions, components, tests, risks, issues) with cross-references between them, in one database that al...
+- [Dassault Reqtify](products/dassault-reqtify.md) (in outline): almost nothing of its own
+- [Doorstop](products/doorstop.md) (in outline): requirements as one small text file each, in folders that are documents, kept under version control
+- [Eclipse RMF](products/eclipse-rmf.md) (in outline): a ReqIF file, edited in place
+- [Flow Engineering](products/flow-engineering.md) (thinly): requirements for hardware, tied to design values and to tests, for teams that change the design often
+- [Helix ALM](products/helix-alm.md) (in outline): requirements, issues, test cases and test runs in one project database, each with its own workflow, linked to each other
+- [IBM DOORS](products/ibm-doors.md) (well): requirements as numbered objects in ordered modules, with attributes, links, baselines and history
+- [IBM DOORS Next](products/ibm-doors-next.md) (in outline): requirements as web resources, each with an address, grouped into modules, with typed links to work items and tests in sister tools
+- [IBM Requirements Quality Assistant](products/ibm-requirements-quality-assistant.md) (thinly): a quality score and a list of faults for each requirement in DOORS Next
+- [Innoslate](products/innoslate.md) (in outline): requirements and a system model in one database of typed entities: actions, assets, requirements, risks, decisions, costs, times and the relations...
+- [Jama Connect](products/jama-connect.md) (well): requirements, tests and risks as items of configurable types, with relationships, versions, baselines and reviews
+- [Ketryx](products/ketryx.md) (in outline): the approvals, traces and release documents that a regulator needs, laid over work that stays in Jira, in Git hosting and in build tools
+- [Matrix Requirements](products/matrix-requirements.md) (in outline): the design history of a medical device: requirements, specifications, risks, tests and the signed documents built from them
+- [Modern Requirements](products/modern-requirements.md) (in outline): nothing of its own for the requirement itself
+- [OpenFastTrace](products/openfasttrace.md) (in outline): nothing of its own
+- [PTC Codebeamer](products/ptc-codebeamer.md) (in outline): items in trackers, where a tracker is a typed list with its own fields and workflow
+- [QVscribe](products/qvscribe.md) (in outline): nothing durable
+- [ReqView](products/reqview.md) (in outline): requirements documents kept as JSON files, with attributes, links and comments, on a shared folder or under Git or Subversion
+- [Siemens Polarion](products/siemens-polarion.md) (well): work items of any configured type, written and read through documents, with every change kept as a revision
+- [Sphinx-Needs](products/sphinx-needs.md) (well): requirements, specifications, tests and any other typed item, written as blocks inside documentation that is built by Sphinx
+- [SpiraTeam](products/spirateam.md) (in outline): requirements, test cases, test runs, incidents, tasks, releases and risks for a product, all in one store
+- [StrictDoc](products/strictdoc.md) (checked): asks, written as numbered requirement statements in plain text files, and the links between them
+- [Trace.Space](products/trace-space.md) (thinly): as the family, as far as the assistant knows
+- [Valispace](products/valispace.md) (in outline): the numbers of a design (each value with a unit, a formula and a margin, hung on a tree of components) and the requirements those numbers must meet
+- [Visure](products/visure.md) (thinly): as the family: requirements with attributes, traces, baselines and workflows
+
+## 4. Architecture and system models ([family file](families/04-architecture-and-system-models.md))
+
+- [Ansys System Architecture Modeler](products/ansys-system-architecture-modeler.md) (thinly): SysML version 2 models in a browser-based tool
+- [Astah SysML](products/astah-sysml.md) (thinly): a SysML version 1 model in a single file
+- [Capella](products/capella.md) (well): an architecture worked out in four levels, each realizing the one above: what the users need to do, what the system must do, how it is organized lo...
+- [CATIA Magic](products/catia-magic.md) (well): a SysML or UML model, in a file or on a server with branches, commits and locks on single elements
+- [draw.io](products/draw-io.md) (well): a diagram as one XML file, stored wherever the user chooses
+- [Eclipse Papyrus](products/eclipse-papyrus.md) (in outline): a UML or SysML version 1 model as three XML files
+- [GENESYS](products/genesys.md) (in outline): a whole systems engineering effort as a database of typed entities and named relations: requirements, functions, components, interfaces, links, ite...
+- [IBM Rhapsody](products/ibm-rhapsody.md) (in outline): a UML or SysML model of embedded software and systems, kept as many small files so it can go under version control
+- [Lucidchart](products/lucidchart.md) (in outline): diagrams in the browser, edited by several people at once
+- [MATLAB System Composer](products/matlab-system-composer.md) (checked): an architecture of components, ports and connections, as the top layers of a Simulink model
+- [Mermaid](products/mermaid.md) (well): one diagram, as a few lines of text inside a document
+- [Modelio](products/modelio.md) (thinly): UML, BPMN, SysML and ArchiMate models in a project workspace
+- [OSATE](products/osate.md) (in outline): the architecture of an embedded computer system: threads and processes, the processors, memories and buses they run on, and which software is bound...
+- [PlantUML](products/plantuml.md) (well): one diagram as text, in its own file or inside documentation
+- [PTC Modeler](products/ptc-modeler.md) (thinly): UML, SysML and UAF models in a multi-user object database
+- [SCADE Architect](products/scade-architect.md) (thinly): the system and software architecture of certified embedded equipment, in a restricted form of SysML
+- [Sparx Enterprise Architect](products/sparx-enterprise-architect.md) (well): models in any notation (UML, SysML, BPMN, ArchiMate, UAF and more) held in one relational database
+- [Structurizr](products/structurizr.md) (in outline): a model of a software system (people, systems, containers, components and the relations among them) written as text, and the views drawn from it
+- [Syside](products/syside.md) (in outline): nothing of its own
+- [SysON](products/syson.md) (in outline): SysML version 2 models, edited in a browser and stored in a database
+- [Systems Tool Kit (STK)](products/systems-tool-kit.md) (in outline): a scenario: a span of time, and objects in it (satellites, aircraft, ground stations, ships, sensors, radios) with their motion and their properties
+- [Team for Capella](products/team-for-capella.md) (in outline): one Capella model held on a server so several people can edit it at once
+- [The OMG pilot implementation of SysML version 2](products/omg-pilot-implementation.md) (in outline): the reference tools written by the people who wrote the standard, and the standard's own model libraries
+- [Vector PREEvision](products/vector-preevision.md) (in outline): the whole electrical and electronic architecture of a vehicle in linked layers, from requirements down to the wires
+- [Visio](products/visio.md) (well): pages of shapes, connectors and text
+- [Visual Paradigm](products/visual-paradigm.md) (thinly): diagrams and models in many notations (UML, SysML, BPMN, entity-relationship, ArchiMate), with side tools for user stories, wireframes and customer...
+
+## 5. Detailed design and analysis ([family file](families/05-detailed-design-and-analysis.md))
+
+- [3DCS](products/3dcs.md) (thinly): a model of how an assembly goes together: which features locate each part, in what order parts are joined, the tolerance on every feature that matt...
+- [Abaqus](products/abaqus.md) (in outline): a finite element model in a keyword text file, and a results database
+- [ACIS](products/acis.md) (thinly): as [Parasolid](products/parasolid.md): the engine inside other programs, met only as a file format
+- [Altium Designer](products/altium-designer.md) (in outline): a circuit board design: the schematic, the layout, the component library, the bill of materials and the files sent for fabrication
+- [Amesim](products/amesim.md) (thinly): a system of hydraulic, pneumatic, thermal, mechanical and electrical components, drawn from validated libraries
+- [Ansys Mechanical](products/ansys-mechanical.md) (in outline): a structural or thermal analysis as a project: geometry, mesh, materials, loads, solver settings and results, in a tree
+- [ASTOS](products/astos.md) (thinly): launch, entry and orbit transfer trajectories and the vehicle models behind them
+- [AutoCAD](products/autocad.md) (in outline): drawings: lines, arcs, text and dimensions on layers, in two dimensions for the most part
+- [Basilisk](products/basilisk.md) (thinly): a spacecraft simulation as a Python script that connects modules for dynamics, environment, sensors, actuators and flight algorithms
+- [Cadence Allegro and OrCAD](products/cadence-allegro-and-orcad.md) (thinly): board designs, as [Altium Designer](products/altium-designer.md): schematic, layout, libraries, outputs
+- [Cadence Virtuoso](products/cadence-virtuoso.md) (thinly): custom and analogue chip designs: schematics, layouts and simulation set-ups, in libraries of cells with several views each
+- [CalculiX](products/calculix.md) (thinly): a finite element model in a keyword text file modelled on [Abaqus](products/abaqus.md)'s, and its results
+- [Cantera](products/cantera.md) (thinly): chemical mechanisms as text files: species, their thermodynamic data, and reactions with their rates
+- [Capital](products/capital.md) (thinly): the electrical system of a vehicle or aircraft: which device connects to which, through which wires and connectors, and the harness that carries th...
+- [CATIA](products/catia.md) (in outline): the full three-dimensional definition of very large products: airframes, cars, ships
+- [CETOL](products/cetol.md) (thinly): as [3DCS](products/3dcs.md): the tolerances and assembly relations of a design, and the predicted spread of the dimensions that matter
+- [cFS](products/cfs.md) (in outline): a spacecraft's flight software as a set of applications on a shared core, with tables of settings that can be changed in flight
+- [CGM](products/cgm.md) (thinly): nothing met directly
+- [Claude Code](products/claude-code.md) (checked): the transcript of each session, instruction files in the repository and for the person, and a folder of notes kept between sessions
+- [CLion](products/clion.md) (thinly): as [IntelliJ](products/intellij.md), for C and C++
+- [CODE V](products/code-v.md) (thinly): as [Zemax OpticStudio](products/zemax-opticstudio.md): an optical system as a sequence of surfaces
+- [Code_Aster](products/code-aster.md) (thinly): a structural or thermal analysis as a command file and a mesh
+- [Codex](products/codex.md) (thinly): sessions of work on a repository, and an instructions file the repository provides
+- [Collimator](products/collimator.md) (thinly): block diagram models of dynamic systems, in a browser, with Python inside the blocks
+- [COMSOL](products/comsol.md) (thinly): a model in one file: geometry, physics, mesh, studies and results, with every setting visible in a tree
+- [Copernicus](products/copernicus.md) (thinly): spacecraft trajectories built from segments, each with its own start, propagation, engine and end conditions
+- [Creo](products/creo.md) (in outline): parts as feature histories driven by dimensions, assemblies, and drawings
+- [CST](products/cst.md) (thinly): as [HFSS](products/hfss.md): electromagnetic models of antennas, devices and whole installations
+- [Cursor](products/cursor.md) (thinly): as [Visual Studio Code](products/visual-studio-code.md), of which it is a copy; plus rule files in the repository that tell its assistant how to work there
+- [Dakota](products/dakota.md) (thinly): a study defined in a text input file: the method, the variables with their ranges or distributions, and how to run the simulation
+- [Dymola](products/dymola.md) (thinly): models written in Modelica, an open language in which a component is described by its equations
+- [Eclipse](products/eclipse.md) (thinly): a workspace of projects, with settings in a hidden `.metadata` folder that is specific to one computer
+- [Emacs](products/emacs.md) (thinly): a personal configuration, and for many of its users their notes, tasks and mail
+- [Enventive](products/enventive.md) (thinly): a mechanism as a two-dimensional sketch with dimensions, tolerances, forces and equations
+- [EPLAN](products/eplan.md) (thinly): the electrical design of machines and plants: circuit diagrams, terminal and cable lists, and the layout of control cabinets, with every device dra...
+- [ESATAN-TMS](products/esatan-tms.md) (thinly): as [Thermal Desktop](products/thermal-desktop.md): a spacecraft's thermal network and its predicted temperatures
+- [F Prime](products/f-prime.md) (in outline): flight software as components with typed ports, and one model from which the code, the ground system's dictionaries and the documentation are all g...
+- [FEKO](products/feko.md) (thinly): as [HFSS](products/hfss.md): electromagnetic models
+- [Femap](products/femap.md) (thinly): a finite element model and its results in one file, before and after solving
+- [Fibersim](products/fibersim.md) (thinly): the definition of a composite part: every ply, its material, its fibre direction, its boundary, and the order in which the plies are laid
+- [Fluent](products/fluent.md) (thinly): a flow simulation: the mesh of the fluid volume, the physical models chosen, the boundary conditions, and the computed flow field
+- [FreeCAD](products/freecad.md) (in outline): parametric parts, assemblies and drawings in one file per document
+- [FreeFlyer](products/freeflyer.md) (thinly): mission plans written as scripts: spacecraft, their orbits and manoeuvres, ground stations, and the products computed from them
+- [FreeRTOS](products/freertos.md) (thinly): as [VxWorks](products/vxworks.md): an operating system kernel, not a record
+- [FUN3D](products/fun3d.md) (thinly): aerodynamic flow simulations on unstructured meshes
+- [Fusion](products/fusion.md) (thinly): designs kept in the vendor's cloud, with every save a version: mechanical parts, tool paths, simple analyses, and circuit boards, in one program
+- [GitHub Copilot](products/github-copilot.md) (thinly): nothing of its own beyond an instructions file a repository can provide
+- [GMAT](products/gmat.md) (in outline): a mission as a script: spacecraft, propagators, burns, targets, and the sequence of events
+- [GNAT Pro](products/gnat-pro.md) (thinly): nothing of its own
+- [Granite](products/granite.md) (thinly): nothing met directly
+- [GT-SUITE](products/gt-suite.md) (thinly): one-dimensional models of engines and vehicle systems: gas flow through an engine, cooling circuits, batteries, drivelines
+- [HEEDS](products/heeds.md) (thinly): as [ModelCenter](products/modelcenter.md): a chain of analysis tools and the designs explored through it
+- [HFSS](products/hfss.md) (thinly): a three-dimensional model of an antenna, connector, circuit board or package, and the electromagnetic fields computed in and around it
+- [HyperSizer](products/hypersizer.md) (thinly): the sizing of an aerospace structure: for every panel and beam, the candidate designs, the loads on it, each failure mode checked, and the margin f...
+- [INTEGRITY](products/integrity.md) (thinly): as [VxWorks](products/vxworks.md): an operating system, not a record
+- [IntelliJ](products/intellij.md) (thinly): nothing of its own beyond project settings in a `.idea` folder
+- [Inventor](products/inventor.md) (thinly): parts, assemblies and drawings, as the family
+- [Isight](products/isight.md) (thinly): as [ModelCenter](products/modelcenter.md): a workflow of simulation tools with experiments, optimization and reliability studies wrapped round it
+- [JSBSim](products/jsbsim.md) (thinly): an aircraft as XML files: its mass, its aerodynamic coefficients as tables, its engines, its control system
+- [KiCad](products/kicad.md) (in outline): a board design as text files: schematic, layout, symbols and footprints
+- [LS-DYNA](products/ls-dyna.md) (thinly): a model of a fast, violent event in a keyword text file, and the state of the model at many instants
+- [MATLAB](products/matlab.md) (checked): scripts, functions and data files, and whatever an engineer's analysis consists of: a trade study, a control design, the reduction of a test
+- [modeFRONTIER](products/modefrontier.md) (thinly): as [ModelCenter](products/modelcenter.md): a workflow of analysis tools and the population of designs it has evaluated
+- [ModelCenter](products/modelcenter.md) (thinly): a workflow that chains analysis tools: which program's output feeds which program's input, and the results of running the chain many times
+- [MSC Nastran](products/msc-nastran.md) (in outline): a structure as a finite element model in a text deck, and the results of solving it
+- [NASA CEA](products/nasa-cea.md) (in outline): nothing between runs
+- [NASGRO](products/nasgro.md) (thinly): analyses of how a crack grows in a part under repeated loading, and a database of material crack-growth properties
+- [NPSS](products/npss.md) (thinly): an engine as a network of components (inlet, compressor, burner, turbine, nozzle) joined by fluid and shaft connections, with each component's perf...
+- [nTop](products/ntop.md) (thinly): a part defined as a chain of operations on mathematical fields, not as faces and edges
+- [NX](products/nx.md) (in outline): the three-dimensional definition of complex products, with machining and analysis in the same program
+- [Onshape](products/onshape.md) (in outline): CAD kept as data in a hosted database, with every change recorded, and with branches and merges
+- [Open CASCADE](products/open-cascade.md) (thinly): nothing of its own
+- [OpenFOAM](products/openfoam.md) (in outline): a flow simulation as a folder of text files: the mesh, the settings, and a sub-folder of results for each saved time
+- [OpenMDAO](products/openmdao.md) (thinly): a design problem as Python code: components that compute outputs from inputs, the connections among them, and the design variables, objective and c...
+- [OpenModelica](products/openmodelica.md) (thinly): Modelica models, as [Dymola](products/dymola.md)
+- [OptiStruct](products/optistruct.md) (thinly): a finite element model in a format close to Nastran's, and for an optimization, the shape it arrived at
+- [OVERFLOW](products/overflow.md) (thinly): aerodynamic flow simulations on sets of overlapping structured grids
+- [Parasolid](products/parasolid.md) (in outline): nothing an agent meets directly, except its file format
+- [Patran](products/patran.md) (thinly): as [Femap](products/femap.md): a finite element model and its results, built for and read back from a solver
+- [POST2](products/post2.md) (thinly): the flight of a vehicle through an atmosphere as a sequence of events, each changing the vehicle's configuration or guidance
+- [PyCharm](products/pycharm.md) (thinly): as [IntelliJ](products/intellij.md), for Python
+- [QNX](products/qnx.md) (thinly): as [VxWorks](products/vxworks.md): an operating system, not a record
+- [Quartus](products/quartus.md) (thinly): as [Vivado](products/vivado.md), for the other main maker's programmable chips
+- [Rhino](products/rhino.md) (thinly): free-form curves and surfaces, exactly
+- [ROS](products/ros.md) (in outline): a robot's software as programs that exchange typed messages, and recordings of everything they said
+- [RPA](products/rpa.md) (thinly): the conceptual design of a liquid rocket engine: its propellants, cycle, chamber and nozzle sizes, and estimated performance
+- [RTEMS](products/rtems.md) (thinly): as [VxWorks](products/vxworks.md): the operating system under the software, not a record
+- [SCADE Suite](products/scade-suite.md) (thinly): control software as diagrams of data flow and state machines in a language with exact mathematical meaning
+- [seL4](products/sel4.md) (thinly): a microkernel, and beside it a machine-checked proof that its code does what its specification says
+- [ShapeManager](products/shapemanager.md) (thinly): nothing met directly
+- [Siemens EDA](products/siemens-eda.md) (thinly): see the member tools
+- [Siemens Xpedition and PADS](products/siemens-xpedition-and-pads.md) (thinly): board designs, as [Altium Designer](products/altium-designer.md)
+- [Simcenter Nastran](products/simcenter-nastran.md) (thinly): as [MSC Nastran](products/msc-nastran.md): a finite element model in the same text format, and its results
+- [Simscape](products/simscape.md) (thinly): a physical system (mechanical, electrical, hydraulic, thermal) as a diagram of components joined by physical connections
+- [Simulink](products/simulink.md) (checked): a dynamic system as a diagram of blocks joined by signals, in a hierarchy of subsystems
+- [Solid Edge](products/solid-edge.md) (thinly): parts, assemblies and drawings, as the family
+- [SolidWorks](products/solidworks.md) (in outline): parts, assemblies and drawings, as the family
+- [STAR-CCM+](products/star-ccm.md) (thinly): a flow simulation in one file: geometry, mesh, physics, results, and the pipeline that connects them
+- [Synopsys](products/synopsys.md) (thinly): a digital chip's path from a description in a hardware language to a physical layout: the logic after synthesis, the placed and routed design, and...
+- [Thermal Desktop](products/thermal-desktop.md) (thinly): a spacecraft's thermal model: surfaces and solids as a network of nodes and conductors, their optical properties, the orbit and attitude, the heate...
+- [Trick](products/trick.md) (thinly): a simulation assembled from models written in C and C++, with a definition file that says which models run at what rate
+- [Vim](products/vim.md) (in outline): nothing but a personal settings file
+- [Visual Studio](products/visual-studio.md) (thinly): solutions and projects: the files that say what is built from what, for Windows, .NET and C++ software
+- [Visual Studio Code](products/visual-studio-code.md) (checked): nothing of its own beyond settings
+- [Vivado](products/vivado.md) (thinly): the design of a programmable logic chip: source in a hardware description language, constraints on pins and timing, and the reports of each build
+- [VxWorks](products/vxworks.md) (thinly): nothing an agent reads as records
+- [Xcode](products/xcode.md) (thinly): projects and workspaces for software on Apple's devices
+- [Zemax OpticStudio](products/zemax-opticstudio.md) (thinly): an optical system as a table of surfaces: each with a radius, a thickness to the next, a material and an aperture
+- [Zephyr](products/zephyr.md) (thinly): as [VxWorks](products/vxworks.md): an operating system, not a record
+- [Zuken CR-8000](products/zuken-cr-8000.md) (thinly): board designs, as [Altium Designer](products/altium-designer.md)
+- [Zuken E3.series](products/zuken-e3-series.md) (thinly): wiring, cabling, harness and control panel designs, held as one database from which every sheet is a view
+
+## 6. Product data, configuration and change, version control ([family file](families/06-product-data-and-change.md))
+
+- [3DEXPERIENCE (ENOVIA)](products/3dexperience.md) (in outline): the product as CAD structure and as engineering items, with maturity states, revisions and change actions, on one platform shared with design, simu...
+- [Aconex](products/aconex.md) (in outline): every document and every formal message exchanged between the companies on a building or engineering project
+- [Alfresco](products/alfresco.md) (in outline): documents as nodes in a repository, with types, properties, versions, rules and workflows
+- [AllSpice](products/allspice.md) (in outline): Git repositories of electronics designs, with design reviews in the form of pull requests
+- [Ansible](products/ansible.md) (well): how machines should be set up and how operations are carried out on them, written as lists of tasks; and a list of the machines
+- [Aras Innovator](products/aras-innovator.md) (in outline): parts, documents, bills of materials and changes, in a system whose own data model is data that the customer edits
+- [Arena](products/arena.md) (in outline): items, bills of materials, sourcing, files and changes for small and mid-sized hardware companies, shared with their contract manufacturers
+- [Argo CD](products/argo-cd.md) (in outline): which Git repository and path defines each application on which Kubernetes cluster, whether the cluster matches it, and whether the application is...
+- [Artifactory](products/artifactory.md) (in outline): every built thing a company makes or depends on: libraries, installers, container images, each stored once under its checksum, with a record of the...
+- [Autodesk Vault](products/autodesk-vault.md) (in outline): CAD files from Inventor and AutoCAD, their versions and revisions, the references between them, and in the top edition, items, bills of materials a...
+- [Azure Repos](products/azure-repos.md) (in outline): Git repositories with pull requests, inside an Azure DevOps project
+- [BigLever Gears](products/biglever-gears.md) (thinly): as [pure::variants](products/pure-variants.md): a catalogue of features, a "bill of features" for each product, and marked points of variation inside the as...
+- [Bild](products/bild.md) (thinly): CAD files with versions, viewed and reviewed in a browser, for small hardware teams
+- [Bitbucket](products/bitbucket.md) (in outline): Git repositories with pull requests, in companies that use Jira
+- [Bluebeam Revu](products/bluebeam-revu.md) (in outline): markups on PDF pages
+- [Box](products/box.md) (in outline): files in folders in the vendor's cloud, with versions, sharing, named data attached to files, retention rules and a log of every access
+- [Chef](products/chef.md) (in outline): the desired state of machines as "recipes" written in Ruby; the machines registered with a server; and, with InSpec, checks written as code with th...
+- [ClearCase](products/clearcase.md) (in outline): every version of every file, each file with its own tree of branches, plus a record of exactly which versions went into each build
+- [CoLab](products/colab.md) (in outline): the feedback given on a design: each comment pinned to a place on a CAD model or drawing, with an owner, a status and a thread of replies
+- [crates.io](products/crates-io.md) (in outline): crates by name and version, as source
+- [Docker Hub](products/docker-hub.md) (well): container images, public and private, each a stack of layers stored under the checksum of its content
+- [Duro](products/duro.md) (thinly): as the family, for young hardware companies: components, assemblies, bills of materials, revisions, change orders
+- [Egnyte](products/egnyte.md) (in outline): a company's shared drive, moved to the cloud and kept in step with local storage, with versions, permissions by folder and a log of access
+- [Five Flute](products/five-flute.md) (thinly): issues raised against a hardware design, each with a marked-up picture of the CAD model, drawing or document it concerns
+- [Flux](products/flux.md) (in outline): as [Argo CD](products/argo-cd.md): which source defines what runs on a Kubernetes cluster, and whether the cluster matches it
+- [Forgejo](products/forgejo.md) (in outline): as [Gitea](products/gitea.md), from which it was split
+- [Fusion Manage](products/fusion-manage.md) (in outline): whatever the customer configures
+- [Gerrit](products/gerrit.md) (in outline): every proposed change to a Git repository, each as one commit under review, with its successive patch sets, the votes on it and the comments
+- [Git](products/git.md) (checked): every past state of a folder of files, who recorded each state and when, and how the states descend from one another
+- [Gitea](products/gitea.md) (in outline): as [GitHub](products/github.md) in small: repositories, pull requests, issues, releases, packages, and automatic jobs
+- [GitHub](products/github.md) (well): Git repositories, and around them the proposed changes (pull requests) with their reviews and automatic checks, issues, releases, and the rules abo...
+- [GitHub Packages](products/github-packages.md) (in outline): packages and container images published from a GitHub repository, in the common formats
+- [GitLab](products/gitlab.md) (well): Git repositories with merge requests, issues, epics, pipelines of automatic jobs, package and container registries, and security findings, all in o...
+- [Harbor](products/harbor.md) (in outline): container images and related artifacts on a company's own servers, grouped in projects with members and roles
+- [Helm](products/helm.md) (well): how an application is installed on a Kubernetes cluster, as a chart (templates with default values), and every installed instance of it with its hi...
+- [Jujutsu](products/jujutsu.md) (in outline): the same history as Git, stored in a Git repository, plus two things Git lacks: an identity for each change that survives rewriting, and a log of e...
+- [M-Files](products/m-files.md) (in outline): documents and other business objects, organized by what each one is and what it relates to, with versions, workflow states and permissions
+- [Maven Central](products/maven-central.md) (in outline): libraries named by a group, an artifact and a version, each with its description file, checksums and signatures
+- [Mercurial](products/mercurial.md) (in outline): as Git: every past state of a tree, in full on every copy
+- [Nexus](products/nexus.md) (in outline): as [Artifactory](products/artifactory.md): a company's own builds and its cached copies of public packages, in many formats
+- [npm](products/npm.md) (well): several million packages by name and version, each version an archive with a description of what it depends on
+- [OpenBOM](products/openbom.md) (in outline): catalogs of items and bills of materials, shown and edited as shared spreadsheets, with saved revisions and a history of changes
+- [OpenText Documentum](products/opentext-documentum.md) (in outline): controlled documents in very large numbers, each with typed properties, versions, a lifecycle, permissions and copies in other formats
+- [OpenTofu](products/opentofu.md) (in outline): as [Terraform](products/terraform.md), from which it was copied in 2023
+- [Oracle Agile](products/oracle-agile.md) (in outline): items, bills of materials, approved manufacturers for each part, and changes, for companies whose products are built by contract manufacturers
+- [Perforce Helix Core](products/perforce-helix-core.md) (well): every version of every file in one central store, including very large files that cannot be merged
+- [ProjectWise](products/projectwise.md) (in outline): the drawings, models and documents of roads, railways, bridges, plants and utilities, with attributes, versions, workflow states, and the reference...
+- [Propel](products/propel.md) (in outline): items, bills, changes and quality records, stored as objects on the Salesforce platform
+- [Pulumi](products/pulumi.md) (in outline): as [Terraform](products/terraform.md): the declared set-up of cloud resources, and a state recording what exists
+- [Puppet](products/puppet.md) (in outline): the desired state of each machine, declared in its own language; the facts each machine reports about itself; and a report of every enforcement run
+- [pure::variants](products/pure-variants.md) (in outline): the features a family of products can have, the rules about which features go together, the choice of features that defines each product, and how e...
+- [PyPI](products/pypi.md) (well): Python packages by name and version, as source archives and as files built for particular systems
+- [SAP PLM](products/sap-plm.md) (in outline): the material, its bills of materials, the documents attached to it, and change numbers that date every alteration
+- [SolidWorks PDM](products/solidworks-pdm.md) (in outline): SolidWorks files and any other files, with versions, revisions, a data card of properties on each, and a workflow state
+- [Subversion](products/subversion.md) (well): every past state of one central tree of files and folders, under a single revision number that counts up for the whole repository
+- [Teamcenter](products/teamcenter.md) (in outline): every part and document of a product, their revisions, the files attached to each, the product structure, and the changes, for very large manufactu...
+- [Terraform](products/terraform.md) (well): what a set of cloud resources should be, written as text; and a state file recording what was last created and under which real identifiers
+- [Unity Version Control](products/unity-version-control.md) (in outline): code and large binary files together, with a branch per task as the normal way of working
+- [Veeva Vault](products/veeva-vault.md) (in outline): the controlled documents and the regulated records of a life sciences company: procedures, trial files, submissions to regulators, promotional mate...
+- [Windchill](products/windchill.md) (well): parts, documents and CAD data with their versions, the product structure, and a full change process
+
+## 7. Planning and tracking work ([family file](families/07-planning-and-tracking-work.md))
+
+- [Airtable](products/airtable.md) (in outline): bases of linked tables that a team designs itself, each record with typed fields, comments and a history
+- [ALICE](products/alice.md) (thinly): the rules by which a building is built (which crew does which element, how fast, after what), and the schedules those rules produce
+- [Appian](products/appian.md) (in outline): processes an organization has drawn and automated, every running instance of each, and the tasks waiting on people
+- [AppSheet](products/appsheet.md) (thinly): nothing of its own, in the usual case
+- [Asana](products/asana.md) (in outline): tasks in projects, for teams outside engineering: marketing, operations, programme offices
+- [Asta Powerproject](products/asta-powerproject.md) (thinly): construction schedules, as [Primavera P6](products/primavera-p6.md)
+- [Azure DevOps Boards](products/azure-devops-boards.md) (well): work items of several types, their links to each other and to code, builds and tests, and every revision of each
+- [Basecamp](products/basecamp.md) (in outline): a project's messages, to-do lists, files, schedule and chat, kept deliberately simple
+- [BMC Helix](products/bmc-helix.md) (thinly): as [ServiceNow](products/servicenow.md): incidents, problems, changes, work orders, requests and a configuration database
+- [Camunda](products/camunda.md) (in outline): process diagrams in the standard notation BPMN, every running and finished instance of each, the tasks waiting on people, and the incidents where a...
+- [ClickUp](products/clickup.md) (thinly): tasks in a deep tree of workspaces, spaces, folders and lists, with documents, chat, goals and time tracking in the same product
+- [Deltek Acumen](products/deltek-acumen.md) (thinly): nothing lasting
+- [Deltek Cobra](products/deltek-cobra.md) (in outline): the budget of a contract cut into control accounts and work packages, spread over time; the value earned in each period; the actual cost; and the f...
+- [Deltek Open Plan](products/deltek-open-plan.md) (thinly): schedules across many projects in one database, with resources
+- [Digital.ai Agility](products/digital-ai-agility.md) (thinly): as [Rally](products/rally.md): the work of many agile teams, from funded themes down to tasks
+- [EcoSys](products/ecosys.md) (thinly): the cost side of capital projects for owners and engineering contractors: budgets, commitments, actual spend, forecasts, changes, progress and earn...
+- [Empower](products/empower.md) (thinly): nothing of its own to begin with
+- [FileMaker](products/filemaker.md) (in outline): a custom database in a file: tables, the screens laid out over them, and scripts
+- [forProject](products/forproject.md) (thinly): earned value data, kept in or beside a Microsoft Project schedule
+- [Freshservice](products/freshservice.md) (thinly): as [ServiceNow](products/servicenow.md), for mid-sized organizations: tickets, problems, changes, releases, assets and a service catalog
+- [GanttProject](products/ganttproject.md) (thinly): a small schedule in one XML file: tasks, links, resources, baselines
+- [GitHub Issues](products/github-issues.md) (in outline): issues beside the code they concern, and project tables that gather issues and pull requests from many repositories
+- [GitLab issues](products/gitlab-issues.md) (thinly): issues, tasks and epics beside the code, with boards, milestones and iterations
+- [HCL Domino](products/hcl-domino.md) (in outline): databases of documents, each document a loose set of fields, copied between servers and laptops and kept in step
+- [Ivanti](products/ivanti.md) (thinly): in its service management product, as [ServiceNow](products/servicenow.md): incidents, requests, problems, changes and assets
+- [Jira](products/jira.md) (well): one item per piece of work
+- [Jira Service Management](products/jira-service-management.md) (in outline): requests from customers and employees, as Jira issues with what a service desk adds: a requester outside the team, promised response and resolution...
+- [Kissflow](products/kissflow.md) (thinly): processes a business department defines itself: a form and the chain of people who must act on it
+- [Linear](products/linear.md) (in outline): issues by team, projects with written updates, and the requests from customers that led to them
+- [Mendix](products/mendix.md) (thinly): applications described as models: a data model, visual logic, pages, workflows and access rules
+- [Microsoft Planner](products/microsoft-planner.md) (in outline): plans of tasks in buckets, for a team; and since 2024, in the same product, a person's own to-do list and, on paid plans, full project schedules
+- [Microsoft Project](products/microsoft-project.md) (in outline): a schedule in a single file: tasks, the links between them, resources, up to eleven baselines, and progress
+- [Milestones Professional](products/milestones-professional.md) (thinly): a one-page picture of a schedule: summary bars and milestone symbols, made for a briefing
+- [monday.com](products/monday-com.md) (in outline): boards, which are tables of items with typed, coloured columns that each team defines
+- [Nintex](products/nintex.md) (thinly): workflows and forms, mostly around documents and approvals; and, in a separate product, a library of an organization's written processes
+- [nPlan](products/nplan.md) (thinly): a very large collection of past construction schedules, as planned and as built
+- [OmniPlan](products/omniplan.md) (thinly): a schedule in a file, for small teams on Apple computers
+- [OpenProject](products/openproject.md) (in outline): work packages with a bar chart, boards, time and cost, a wiki, and meetings tied to the work they discuss
+- [OutSystems](products/outsystems.md) (thinly): applications as visual models (data, logic, screens, processes), and their deployments across environments
+- [Pega](products/pega.md) (in outline): cases (a claim, a complaint, an account opening) as they move through stages, with every action taken on each
+- [Plane](products/plane.md) (thinly): work items, cycles, modules and pages
+- [Planview AgilePlace](products/planview-agileplace.md) (in outline): kanban boards that model a real process, with lanes that split and nest, limits on each lane, and cards linked from a portfolio board down to team...
+- [Power Apps](products/power-apps.md) (in outline): whatever an organization's own staff build: applications made of tables, forms and rules, by the thousand in a large company
+- [Power Automate](products/power-automate.md) (in outline): flows: a trigger and a chain of actions across other tools; the recent runs of each; and approvals
+- [Primavera P6](products/primavera-p6.md) (in outline): the schedule of a large capital project: tens of thousands of activities, the logic between them, resources, and every monthly update
+- [Primavera Unifier](products/primavera-unifier.md) (thinly): an owner's capital program: each project's cost sheet, funding, contracts, and the formal exchanges with contractors (requests for information, sub...
+- [ProjectLibre](products/projectlibre.md) (thinly): a schedule in a file, as [Microsoft Project](products/microsoft-project.md)
+- [Quickbase](products/quickbase.md) (in outline): applications made of related tables, forms, reports and roles, built by operations staff
+- [Rally](products/rally.md) (in outline): the work of many agile teams in a large company: portfolio items, features, user stories, tasks, defects and tests, in iterations and releases
+- [Redmine](products/redmine.md) (in outline): issues, versions, time spent, a wiki and a view of the code repository, per project, on a company's own server
+- [Retool](products/retool.md) (thinly): internal tools: screens of tables, forms and buttons, each bound to queries against the company's own databases and services
+- [Safran Project](products/safran-project.md) (thinly): schedules and progress of large energy and shipbuilding projects
+- [Salesforce Flow](products/salesforce-flow.md) (thinly): automations on Salesforce records: what happens when a record is created or changed, guided screens, scheduled actions, and approval processes
+- [ServiceNow](products/servicenow.md) (well): every request, incident, problem and change in a large organization's IT, and by extension its HR cases, customer service cases, security findings,...
+- [Shortcut](products/shortcut.md) (thinly): a software team's stories, epics, iterations and objectives
+- [Smartsheet](products/smartsheet.md) (in outline): sheets of rows with typed columns, used as action lists, plans, schedules and registers, with a history of every cell
+- [Taiga](products/taiga.md) (thinly): a small agile team's epics, user stories, tasks and issues, with a backlog, sprints and a board
+- [Targetprocess](products/targetprocess.md) (thinly): as [Rally](products/rally.md): the work of many agile teams, in a hierarchy the customer can extend
+- [Teamwork](products/teamwork.md) (thinly): projects done for clients: tasks, milestones, time logged, budgets, and who is booked on what
+- [Trello](products/trello.md) (well): boards of lists of cards
+- [Workfront](products/workfront.md) (in outline): the work of large marketing and creative departments: requests coming in through queues, projects made from templates, tasks, reviews of files, tim...
+- [Wrike](products/wrike.md) (thinly): tasks and projects for marketing, creative and professional services teams, with requests coming in through forms and files going out through review
+- [YouTrack](products/youtrack.md) (in outline): issues with fields set per project, boards, time logged, a knowledge base, and help-desk tickets
+- [Zoho Projects](products/zoho-projects.md) (thinly): tasks, milestones, a bar chart with dependencies and baselines, time sheets, and a bug list
+
+## 8. Making ([family file](families/08-making.md))
+
+- [42Q](products/42q.md) (thinly): each circuit board's and unit's route, tests and components through an electronics factory
+- [Acumatica](products/acumatica.md) (thinly): as [NetSuite](products/netsuite.md): a small or mid-sized company's accounts, orders, stock and production, in a hosted system
+- [Amper](products/amper.md) (thinly): when each machine was running, idle or off
+- [AnyLogic](products/anylogic.md) (thinly): a simulation model of a factory, supply chain, market or population, and the results of experiments on it
+- [Argo Workflows](products/argo-workflows.md) (in outline): workflows of many steps and every run of them, with each step's state, inputs, outputs and logs
+- [Augmentir](products/augmentir.md) (thinly): instructions, checklists and training for factory workers, and how each worker performed each step
+- [AVEVA MES](products/aveva-mes.md) (thinly): work orders and their steps, downtime and efficiency of lines, and quality samples
+- [AVEVA PI System](products/aveva-pi-system.md) (in outline): the history of every measurement in a plant, pipeline or power grid, kept for decades
+- [AVEVA System Platform](products/aveva-system-platform.md) (thinly): a model of the plant as objects (each pump, valve, tank and line), with their tags, alarms, history and screens
+- [Azure Pipelines](products/azure-pipelines.md) (in outline): as [GitHub Actions](products/github-actions.md): pipeline definitions, runs, logs, what was built and what was deployed
+- [Bazel](products/bazel.md) (in outline): what every output is built from: the whole graph of targets, their declared inputs, and the commands that produce them
+- [Buildkite](products/buildkite.md) (thinly): as [GitHub Actions](products/github-actions.md): pipelines, builds, jobs and logs
+- [CalcuQuote](products/calcuquote.md) (thinly): a contract assembler's quotes: the customer's bill of materials cleaned up, the suppliers' prices for each line, the labour estimate and the price...
+- [Calypso](products/calypso.md) (thinly): as [PC-DMIS](products/pc-dmis.md): measurement plans and results
+- [CATIA Composites](products/catia-composites.md) (thinly): a composite part as its plies: each one's material, fibre direction, boundary and place in the stack
+- [CENTUM](products/centum.md) (thinly): as [DeltaV](products/deltav.md): the control of a process plant
+- [Cetec ERP](products/cetec-erp.md) (thinly): a small manufacturer's quotes, orders, stock, purchasing, shop floor steps, quality records and accounts
+- [CircleCI](products/circleci.md) (thinly): as [GitHub Actions](products/github-actions.md): pipeline definitions, runs, logs and what was built
+- [CMake](products/cmake.md) (checked): how a C or C++ project is built: its targets, their sources, what each links to, and the choices made for one build folder
+- [CODESYS](products/codesys.md) (thinly): a controller's program, in the languages of the international standard for controllers
+- [Cofactr](products/cofactr.md) (thinly): the electronic components a hardware company needs and owns: what is on each bill of materials, what has been bought, where it is stored, and what...
+- [Critical Manufacturing](products/critical-manufacturing.md) (thinly): every lot's path through hundreds of process steps, and the state of every piece of equipment
+- [DELMIA](products/delmia.md) (thinly): depends on the product
+- [DELMIA Apriso](products/delmia-apriso.md) (thinly): production, warehouse movements, quality checks, maintenance and labour time in a plant
+- [DeltaV](products/deltav.md) (thinly): the control of a process plant: control modules, batch recipes, alarms, operator screens and history, in one product
+- [Deltek Costpoint](products/deltek-costpoint.md) (in outline): what a United States government contractor spent, on which contract, under which cost pool: hours, purchases, material, and the bills and reports m...
+- [DISCUS](products/discus.md) (thinly): the list of every characteristic on a drawing or model (each dimension, note and specification), numbered, and the inspection plan and first articl...
+- [Docker](products/docker.md) (checked): a program packaged with everything it needs to run (an image), and the running copies of it (containers)
+- [Dozuki](products/dozuki.md) (thinly): how each job is done, step by step with photographs, and who has been trained on which version
+- [Epicor Kinetic](products/epicor-kinetic.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), for mid-sized manufacturers: jobs, parts, stock, purchasing, shipping and accounts
+- [ERPNext](products/erpnext.md) (checked): a small or mid-sized company's sales, purchases, stock, production, accounts, projects and assets
+- [ESPRIT](products/esprit.md) (thinly): as [Mastercam](products/mastercam.md)
+- [Experion](products/experion.md) (thinly): as [DeltaV](products/deltav.md): the control of a process plant
+- [FactoryLogix](products/factorylogix.md) (thinly): the building of each circuit board and assembly: which components from which reel went onto which board, at which machine, and each inspection and...
+- [FactoryTalk ProductionCentre](products/factorytalk-productioncentre.md) (thinly): orders, steps, material genealogy and batch records on the shop floor
+- [First Resonance ION](products/first-resonance-ion.md) (thinly): a young hardware company's parts, stock, build procedures, the record of each build, the problems found, and purchases
+- [Fishbowl](products/fishbowl.md) (thinly): a small company's stock across warehouses, with bills of materials, work orders and purchases
+- [FlexSim](products/flexsim.md) (thinly): a model of a factory, warehouse or hospital as queues, machines, carriers and people, and the results of running it
+- [Fulcrum](products/fulcrum.md) (thinly): a small custom manufacturer's quotes, jobs, schedule, stock and purchasing
+- [GibbsCAM](products/gibbscam.md) (thinly): as [Mastercam](products/mastercam.md)
+- [GitHub Actions](products/github-actions.md) (checked): what ran on each change to a repository: the workflow definitions, each run with its jobs, steps and logs, what was built, and what was deployed to...
+- [GitLab CI](products/gitlab-ci.md) (well): as [GitHub Actions](products/github-actions.md): pipeline definitions, each pipeline with its jobs and logs, what was built, and what is deployed where
+- [Global Shop Solutions](products/global-shop-solutions.md) (thinly): a small or mid-sized factory's quotes, jobs, stock, purchasing, schedule and accounts
+- [Gradle](products/gradle.md) (in outline): how a Java, Kotlin or Android project is built: its modules, their dependencies and the tasks that build them
+- [High QA](products/high-qa.md) (thinly): as [DISCUS](products/discus.md), and also the results: it collects measurements from measuring machines and hand gauges against the numbered characteristics
+- [HighByte](products/highbyte.md) (thinly): models that say what raw plant tags mean: which machine each belongs to, its unit of measure, and how values go together
+- [HYDRA](products/hydra.md) (thinly): orders in work, machine states and counts, quality checks, tools, and the working time of people
+- [hyperMILL](products/hypermill.md) (thinly): as [Mastercam](products/mastercam.md)
+- [IFS Cloud](products/ifs-cloud.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), joined in one product to the maintenance of assets and to field service
+- [Ignition](products/ignition.md) (in outline): a plant's tags with their present values, its alarms, its history, and the screens operators use
+- [Infor CloudSuite](products/infor-cloudsuite.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md)
+- [Infor LN](products/infor-ln.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), with strength in complex, project-based manufacturing
+- [InspectionXpert](products/inspectionxpert.md) (thinly): as [DISCUS](products/discus.md): a drawing's characteristics as a numbered list, and the inspection sheets and first article reports made from it
+- [JD Edwards](products/jd-edwards.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), for mid-sized and asset-heavy companies
+- [Jenkins](products/jenkins.md) (well): jobs and every numbered build of each: its result, its log, what it produced
+- [JETCAM](products/jetcam.md) (thinly): how parts are laid out on a sheet for cutting, and the programs for the cutting machines
+- [JobBOSS](products/jobboss.md) (thinly): a machine shop's quotes, jobs with their routings, purchases, shipments and accounts
+- [Katana](products/katana.md) (thinly): a small maker's stock, recipes or bills of materials, production orders and purchases
+- [Kepware](products/kepware.md) (thinly): nothing of its own
+- [Kubernetes](products/kubernetes.md) (checked): what should be running and what is
+- [LaunchDarkly](products/launchdarkly.md) (in outline): every switch in a running product: what it controls, who is served which variation, who looks after it, every change to it, and whether it is still...
+- [Luminovo](products/luminovo.md) (thinly): requests for quotation for electronics, with each line of the bill of materials matched to real parts, prices and stock
+- [MachineMetrics](products/machinemetrics.md) (thinly): what each machine tool was doing at every moment: running, idle, in alarm, which program, how many parts
+- [Mastercam](products/mastercam.md) (in outline): how a part is to be cut: the operations in order, the tools, speeds and feeds, the tool paths, and the program made from them for one machine
+- [Materialise Magics](products/materialise-magics.md) (thinly): how a build on a 3D printer is laid out: which parts, repaired how, in which position and orientation, on which supports, sliced with which setting...
+- [Maven](products/maven.md) (well): what a Java project is: its name and version, its dependencies and how it is packaged
+- [Microsoft Dynamics 365](products/microsoft-dynamics-365.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), in two separate products for two sizes of company
+- [MRPeasy](products/mrpeasy.md) (thinly): a small factory's orders, bills of materials, stock, production schedule and purchases
+- [Net-Inspect](products/net-inspect.md) (thinly): first article inspection reports, measurements of key characteristics, and corrective action requests, shared between an aerospace manufacturer and...
+- [Netfabb](products/netfabb.md) (thinly): as [Materialise Magics](products/materialise-magics.md): the preparation of a build for a 3D printer
+- [NetSuite](products/netsuite.md) (in outline): a growing company's accounts, orders, stock, purchasing and customers, in one hosted system
+- [Nix](products/nix.md) (in outline): exactly what a piece of software was built from, down to the compiler and every library
+- [NX CAM](products/nx-cam.md) (thinly): as [Mastercam](products/mastercam.md): operations, tools, tool paths and machine programs
+- [Octopus Deploy](products/octopus-deploy.md) (thinly): which release of each application is in which environment, how it got there, and who approved it
+- [Odoo](products/odoo.md) (well): a small or mid-sized company's sales, purchases, stock, production, accounts, customers and staff, as one set of connected applications
+- [Oracle E-Business Suite](products/oracle-e-business-suite.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), in Oracle's older suite, run on a company's own servers
+- [Oracle Fusion Cloud ERP](products/oracle-fusion-cloud-erp.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md): orders, stock, production, purchasing and accounts, in Oracle's hosted suite
+- [PAS-X](products/pas-x.md) (thinly): the making of each batch of a drug: every step, weight, material lot, piece of equipment and signature
+- [PC-DMIS](products/pc-dmis.md) (thinly): a measurement routine for a coordinate measuring machine, and for each part measured, the result of every characteristic: nominal, tolerance, measu...
+- [Pico MES](products/pico-mes.md) (thinly): assembly steps done at each station, with the values that connected tools reported
+- [Plataine](products/plataine.md) (thinly): every roll and kit of composite material in a factory: where it is, and how many hours it has spent out of the freezer against its limit
+- [Plex](products/plex.md) (thinly): a plant's orders, stock, production and quality, recorded at the machine as the work is done
+- [Poka](products/poka.md) (thinly): what factory workers need to know and have reported: instructions, training and skills, forms, problems raised on the floor, and a feed of plant news
+- [PolyWorks](products/polyworks.md) (thinly): inspection projects against a 3D model, and their results
+- [PowerMill](products/powermill.md) (thinly): as [Mastercam](products/mastercam.md)
+- [Proficy](products/proficy.md) (thinly): depends on the product: tag history, operator screens, or production and quality records
+- [ProShop](products/proshop.md) (thinly): a machine shop's jobs, with the work instructions, tooling, machine programs, inspection results and quality records all attached to the work order
+- [QAD](products/qad.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), for mid-sized manufacturers
+- [Sage X3](products/sage-x3.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), for mid-sized manufacturers and distributors
+- [SAP Digital Manufacturing](products/sap-digital-manufacturing.md) (thinly): what happened on the floor against each production order: steps started and completed, data collected, components consumed, nonconformances
+- [SAP S/4HANA](products/sap-s-4hana.md) (in outline): a large company's orders, stock, production, purchasing, sales and accounts, in one database
+- [Siemens Opcenter](products/siemens-opcenter.md) (in outline): what was done to each unit or lot at each step, by whom, with which material and equipment
+- [Sight Machine](products/sight-machine.md) (thinly): a plant's production data from many systems, joined into one model of each line, machine and batch
+- [Simio](products/simio.md) (thinly): a simulation model of a plant built from objects, and its results
+- [Solumina](products/solumina.md) (in outline): the complete history of building one serial-numbered product: every operation, who did it and who inspected it, what was measured, which parts and...
+- [SpatialAnalyzer](products/spatialanalyzer.md) (thinly): measurements of very large things (aircraft, ships, antennas, launch vehicles, accelerators and the tooling for them) taken with laser trackers and...
+- [Spinnaker](products/spinnaker.md) (thinly): delivery pipelines to several clouds, their runs, and what is deployed where
+- [Studio 5000](products/studio-5000.md) (in outline): the program of Allen-Bradley controllers: tags, routines, and the configuration of the modules
+- [SwipeGuide](products/swipeguide.md) (thinly): short instructions and checklists for operators, read on a phone or tablet
+- [Syncade](products/syncade.md) (thinly): batch records, recipes, materials and equipment status in drug and biotechnology plants
+- [SYSPRO](products/syspro.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), for mid-sized manufacturers and distributors
+- [SyteLine](products/syteline.md) (thinly): as [SAP S/4HANA](products/sap-s-4hana.md), for mid-sized discrete manufacturers
+- [TeamCity](products/teamcity.md) (thinly): as [Jenkins](products/jenkins.md): build configurations and every build of each
+- [Tecnomatix](products/tecnomatix.md) (thinly): how a factory will make the product, worked out before the factory exists: the sequence of assembly, the robot programs, whether a person can reach...
+- [Tekton](products/tekton.md) (thinly): tasks and pipelines, and each run of them, all as objects in a [Kubernetes](products/kubernetes.md) cluster
+- [ThingWorx](products/thingworx.md) (thinly): connected machines and products as "things", each with properties, services it can perform and events it raises
+- [TIA Portal](products/tia-portal.md) (in outline): the program and configuration of Siemens controllers, operator panels and drives, in one project: the hardware, the networks, the program blocks, t...
+- [TrakSYS](products/traksys.md) (thinly): line efficiency and downtime, quality samples, batches and material traceability
+- [Tulip](products/tulip.md) (in outline): what operators did and measured at each station, in small applications that a process engineer builds without programming
+- [TwinCAT](products/twincat.md) (thinly): the program and configuration of a machine controller that is an ordinary industrial computer
+- [Unanet](products/unanet.md) (thinly): a services firm's projects, the people assigned to them, the hours they charged, and the bills and accounts that follow
+- [Vericut](products/vericut.md) (in outline): the proof that a machine program is safe and cuts the right shape: a simulation of that program on a model of that machine, and the list of what it...
+- [Verisurf](products/verisurf.md) (thinly): inspection of parts and tooling against the 3D model, and models rebuilt from measurements of an existing part
+- [Virtek laser projection](products/virtek-laser-projection.md) (thinly): where each ply or part goes, drawn in laser light on the tool itself, in the order of the lay-up
+- [VKS](products/vks.md) (thinly): work instructions in pictures and video, and the data collected as each step is done
+- [WinCC](products/wincc.md) (thinly): operator screens, tags, alarms and history for a machine or a plant
+- [Yocto](products/yocto.md) (in outline): how the whole operating system of a device is built from source: every component, where its source comes from, how it is built, and its license
+
+## 9. Supply chain ([family file](families/09-supply-chain.md))
+
+- [Accuris](products/accuris.md) (thinly): three things sold by subscription: the text of engineering standards and specifications from hundreds of bodies; data on electronic parts and their...
+- [Altana](products/altana.md) (thinly): a shared map of the world's supply chains: which factory ships what to whom
+- [Arrow](products/arrow.md) (thinly): electronic components sold in production quantities, under contracts with scheduled deliveries
+- [Assent](products/assent.md) (thinly): suppliers' declarations about each part: which restricted substances it contains, where its minerals came from, whether forced labour was involved
+- [Basware](products/basware.md) (thinly): suppliers' invoices: each one received in whatever form, read, matched to its order and receipt, approved and sent for payment
+- [Blue Yonder](products/blue-yonder.md) (thinly): forecasts and plans for manufacturers and retailers, and the running of warehouses and transport
+- [Blue Yonder WMS](products/blue-yonder-wms.md) (thinly): as [Manhattan](products/manhattan.md): stock by bin, tasks and orders in a distribution centre
+- [CargoWise](products/cargowise.md) (thinly): a freight forwarder's whole business: each shipment's file with its bills of lading, containers, milestones, customs entries and charges, and the a...
+- [Coupa](products/coupa.md) (thinly): everything a company spends: requisitions, approvals, orders, invoices, expense claims and payments
+- [DECCS](products/deccs.md) (thinly): a company's dealings with the office that controls the export of military items: its registration, its applications for licenses and agreements, re...
+- [Descartes](products/descartes.md) (thinly): depends on the product
+- [Descartes Visual Compliance](products/descartes-visual-compliance.md) (thinly): every check of a name (a customer, supplier, visitor, employee or research partner) against the lists of restricted and denied parties that governm...
+- [DIBBS](products/dibbs.md) (thinly): the agency's requests for quotation for parts and supplies, by government stock number, with the quotes sent in and the awards made
+- [DigiKey](products/digikey.md) (in outline): electronic components, millions of them: who makes each, its specifications, its data sheet, its price by quantity, how many are on the shelf, and...
+- [Dun & Bradstreet](products/dun-and-bradstreet.md) (in outline): businesses: each one's identity, address, owners, size, and how it pays its bills
+- [e2open](products/e2open.md) (thinly): orders, forecasts, stock and shipments shared between a company and its suppliers, contract manufacturers and carriers
+- [EcoVadis](products/ecovadis.md) (thinly): a rating of each supplier's conduct on the environment, labour and human rights, ethics and its own buying, with a score out of a hundred
+- [ERAI](products/erai.md) (thinly): reports of counterfeit and nonconforming electronic parts, and complaints about companies in the electronics trade that did not pay or did not deliver
+- [Everstream](products/everstream.md) (thinly): events that threaten supply and transport: weather, congestion at ports, unrest, failures of suppliers
+- [Exiger](products/exiger.md) (thinly): findings about suppliers and other outside parties: who owns them, what is said of them, whether they are under sanction, and who is behind them in...
+- [Exostar](products/exostar.md) (thinly): who a person at a supplier is and what they may reach at each large aerospace company; and the orders, forecasts and questionnaires exchanged betwe...
+- [Fictiv](products/fictiv.md) (thinly): as [Xometry](products/xometry.md): a custom part's quote, order and progress
+- [Flexport](products/flexport.md) (thinly): a shipper's international shipments: each one's route, documents, milestones, customs status and costs
+- [FourKites](products/fourkites.md) (thinly): as [project44](products/project44.md): where each shipment is and when it will arrive
+- [GAINS](products/gains.md) (thinly): how much of each item to hold where
+- [GEP SMART](products/gep-smart.md) (thinly): as [SAP Ariba](products/sap-ariba.md): sourcing, contracts, suppliers, orders and invoices
+- [GIDEP](products/gidep.md) (in outline): what members have learned the hard way and told each other: parts and materials that failed or were counterfeit, parts going out of production, and...
+- [Grainger](products/grainger.md) (thinly): supplies for keeping a building or plant running: motors, tools, safety gear, fasteners, cleaning goods
+- [ILS](products/ils.md) (thinly): as [PartsBase](products/partsbase.md): aircraft, marine and defense parts for sale, by part number or government stock number, with condition and quantity;...
+- [Interos](products/interos.md) (thinly): a map of which companies supply which, many levels deep, with risk scores for each: financial, cyber, political, and legal restriction
+- [Ivalua](products/ivalua.md) (thinly): as [SAP Ariba](products/sap-ariba.md): sourcing, contracts, suppliers, orders and invoices
+- [Jaggaer](products/jaggaer.md) (thinly): as [SAP Ariba](products/sap-ariba.md): sourcing, contracts, suppliers, orders and invoices
+- [John Galt](products/john-galt.md) (thinly): forecasts, stock targets and supply plans
+- [Kinaxis Maestro](products/kinaxis-maestro.md) (in outline): a company's whole supply chain plan in one model: demand, supply, stock, capacity and orders, with the scenarios people have tried
+- [Körber](products/korber.md) (thinly): as [Manhattan](products/manhattan.md): stock, tasks and orders in warehouses
+- [Logility](products/logility.md) (thinly): forecasts, stock targets and supply plans
+- [Manhattan](products/manhattan.md) (thinly): everything in a large distribution centre: each item's place by bin, each task given to a person or a machine, each order's progress from receipt t...
+- [McMaster-Carr](products/mcmaster-carr.md) (in outline): what standard industrial parts exist: about seven hundred thousand of them, each with exact dimensions, material, a drawing, usually a 3D model, a...
+- [MercuryGate](products/mercurygate.md) (thinly): loads, carriers, rates, tracking and freight bills
+- [Mouser](products/mouser.md) (thinly): as [DigiKey](products/digikey.md): electronic components with their makers, specifications, prices, stock and stage of life
+- [o9](products/o9.md) (thinly): demand, supply and financial plans in one model
+- [OCR EASE](products/ocr-ease.md) (thinly): a company's export licenses and agreements, what has been shipped or disclosed under each, product classifications, and screenings
+- [Octopart](products/octopart.md) (thinly): for any electronic part number, which distributors have it, how many, and at what price
+- [OMP](products/omp.md) (thinly): plans from long-range down to the schedule of one production line
+- [Oracle Procurement](products/oracle-procurement.md) (thinly): as [SAP Ariba](products/sap-ariba.md): requisitions, sourcing, contracts, orders and a supplier portal
+- [Oracle Transportation Management](products/oracle-transportation-management.md) (thinly): a large shipper's freight: orders to move, the shipments planned from them, the carriers offered each load and their answers, tracking events, and...
+- [PartsBase](products/partsbase.md) (thinly): aircraft parts for sale: who has which part number, in what condition, in what quantity
+- [PIEE and Wide Area Workflow](products/piee-and-wide-area-workflow.md) (in outline): what a contractor delivered to the department and billed for, and the government's inspection and acceptance of it
+- [project44](products/project44.md) (thinly): where each shipment is and when it will arrive, across road, rail, sea and air
+- [Protolabs](products/protolabs.md) (thinly): a custom part's order, with the quote and an analysis of what in the design cannot be made as drawn
+- [RELEX](products/relex.md) (thinly): forecasts and replenishment orders for every product in every shop
+- [Resilinc](products/resilinc.md) (thinly): which site of which supplier makes which of a company's parts, down to suppliers' suppliers, and how long each site would take to recover
+- [Samsara](products/samsara.md) (thinly): what a fleet of vehicles and equipment is doing: position, engine data, fuel, temperature of the load, the driver's hours, and video of events on t...
+- [SAP Ariba](products/sap-ariba.md) (in outline): a company's sourcing events, contracts, suppliers, requisitions, purchase orders and invoices, and on the network, the supplier's side of each order
+- [SAP EWM](products/sap-ewm.md) (thinly): as [Manhattan](products/manhattan.md): stock by storage bin, and the tasks that move it
+- [SAP GTS](products/sap-gts.md) (thinly): each product's classification under export and tariff law, the company's licenses, every screening of a business partner, and customs declarations
+- [SAP IBP](products/sap-ibp.md) (thinly): forecasts, the agreed sales and operations plan, stock targets and supply plans
+- [Sayari](products/sayari.md) (thinly): who owns which company and who ships to whom, worldwide, joined into one graph
+- [SendCutSend](products/sendcutsend.md) (thinly): orders for flat parts cut from sheet: the file uploaded, the material and thickness, the price and the date
+- [SiliconExpert](products/siliconexpert.md) (thinly): the facts about electronic components that are not on the data sheet: each part's stage of life and a forecast of its years remaining, makers' noti...
+- [SNAP-R](products/snap-r.md) (thinly): a company's applications for licenses to export goods and technology that have both civil and military uses, its requests for an official classific...
+- [SPRS](products/sprs.md) (thinly): scores about each supplier, kept by the customer: delivery and quality performance computed from the government's own records, risk ratings for sup...
+- [Thomasnet](products/thomasnet.md) (thinly): which North American companies make or supply what: a directory by product, process and place
+- [ToolsGroup](products/toolsgroup.md) (thinly): forecasts and stock targets for very many items, most of which sell rarely
+- [Tradeshift](products/tradeshift.md) (thinly): invoices and orders exchanged between companies over its network
+- [Xometry](products/xometry.md) (in outline): a custom part's order: the model uploaded, the process, material and finish chosen, the price and date quoted, and its progress
+- [Z2Data](products/z2data.md) (thinly): as [SiliconExpert](products/siliconexpert.md): the stage of life, compliance and alternates of electronic components
+- [Zip](products/zip.md) (thinly): every request to buy something, from the moment an employee asks, with each approval it needs and where it stands
+
+## 10. Checking: test, inspection, review ([family file](families/10-checking.md))
+
+- [AFL++](products/afl.md) (in outline): a growing collection of inputs that each reach some new part of a program, and separately, every input that made it crash or hang
+- [Alloy](products/alloy.md) (thinly): a model of a design as sets of things and the relations between them, with facts that must hold and assertions to test
+- [Astrée](products/astree.md) (in outline): the list of places in C or C++ code where a run-time error could not be ruled out
+- [ATEasy](products/ateasy.md) (thinly): test programs for automatic test equipment, with their instrument drivers, and the results of each run
+- [Azure Test Plans](products/azure-test-plans.md) (in outline): test plans, suites and cases as Azure DevOps work items, and the outcome of each case for each configuration and tester
+- [Bugcrowd](products/bugcrowd.md) (thinly): as [HackerOne](products/hackerone.md): flaw reports from independent researchers and what became of each
+- [Burp Suite](products/burp-suite.md) (in outline): every request and response exchanged with a web application during a security test, and the issues found
+- [Calibre](products/calibre.md) (in outline): every place where the physical layout of a chip breaks one of the manufacturer's rules, and whether the layout implements the intended circuit
+- [Cantata](products/cantata.md) (thinly): unit and integration tests of embedded C and C++, with coverage
+- [CBMC](products/cbmc.md) (in outline): nothing lasting of its own
+- [Checkmarx](products/checkmarx.md) (thinly): security findings across a company's applications: from source code, from dependencies, from infrastructure definitions and from running services,...
+- [CodeQL](products/codeql.md) (in outline): a program turned into a database of facts about itself, queries that find a kind of flaw in any such database, and the alerts those queries raise
+- [Cognex](products/cognex.md) (thinly): the inspection program on each camera, and for each part that passes it, a verdict and some measurements
+- [Coverity](products/coverity.md) (in outline): defects found in source code without running it, each with the path through the code that leads to it, and the triage of each over time
+- [Cucumber](products/cucumber.md) (in outline): the expected behaviour of a system, written as examples in ordinary sentences, each tied to code that carries the sentence out
+- [Cypress](products/cypress.md) (in outline): tests that drive a web application through a browser, with a video and screenshots of each run
+- [Dafny](products/dafny.md) (in outline): programs written together with their specifications, in a language whose compiler refuses code it cannot prove correct
+- [Dependabot](products/dependabot.md) (in outline): alerts that a repository depends on a package version with a known flaw, and the pull requests it opens to move to a safe or newer version
+- [DEWESoft](products/dewesoft.md) (thinly): measurements from its own data acquisition hardware: analog signals, vehicle bus data, video and position, all on one clock
+- [DIAdem](products/diadem.md) (thinly): measurement files from any source, indexed by their descriptive properties so they can be found, and the analyses and reports made from them
+- [dSPACE](products/dspace.md) (in outline): the set-up, the experiments and the automated tests of rigs that connect a vehicle control unit to a simulated vehicle
+- [Epsilon3](products/epsilon3.md) (in outline): procedures for building, testing and operating complex hardware, and every run of each procedure: who did each step, when, and what they recorded
+- [Fortify](products/fortify.md) (thinly): security weaknesses found in source code, held per application version on a central server, with an auditor's judgement on each
+- [Frama-C](products/frama-c.md) (in outline): what each function of a C program requires and guarantees, written as contracts in comments, and for each such property whether it has been proven
+- [garak](products/garak.md) (thinly): a report of which known kinds of attack or misuse a language model gave way to
+- [GoogleTest](products/googletest.md) (in outline): tests of C++ code, compiled into a program that runs them and reports
+- [Graphite](products/graphite.md) (thinly): stacks of small pull requests that build on one another, and how long each waited for review
+- [HackerOne](products/hackerone.md) (in outline): reports of security flaws sent to an organization by independent researchers, the organization's response to each, and the payment made
+- [Helix QAC](products/helix-qac.md) (thinly): every place where C or C++ code departs from a coding standard, and the recorded deviations that permit some of those departures
+- [IADS](products/iads.md) (thinly): flight test telemetry: what was received during a flight, the displays engineers watched, and the events they marked
+- [Inspect](products/inspect.md) (thinly): evaluations of language models, and a log of each run that keeps every sample's whole exchange with the model and its score
+- [Instrumental](products/instrumental.md) (thinly): a photograph of every unit at each key stage of assembly, lined up so that any unit can be compared with any other, joined to the test results for...
+- [Intigriti](products/intigriti.md) (thinly): as [HackerOne](products/hackerone.md)
+- [Isabelle](products/isabelle.md) (thinly): as [Rocq](products/rocq.md): definitions, theorems and machine-checked proofs
+- [JasperGold](products/jaspergold.md) (thinly): properties a chip design must satisfy, and for each, whether it was proven for all possible inputs
+- [Jest](products/jest.md) (in outline): tests of JavaScript and TypeScript code, stored snapshots of expected output, and coverage figures
+- [JUnit](products/junit.md) (well): tests of Java code, written as code beside it, and a report of each run
+- [Keyence](products/keyence.md) (thinly): on each instrument, its settings, and the measurements and verdicts it produced, usually as files on the instrument or a nearby computer
+- [Kiwi TCMS](products/kiwi-tcms.md) (thinly): test plans, test cases, test runs and the execution of each case in each run
+- [Klocwork](products/klocwork.md) (thinly): as [Coverity](products/coverity.md): defects and rule violations found in source code, with their status over time, on a central server
+- [LabVIEW](products/labview.md) (in outline): how a test rig or laboratory set-up measures and controls: programs drawn as diagrams of wired blocks, with a panel of controls and indicators for...
+- [LDRA](products/ldra.md) (thinly): analysis results, test results and coverage for safety-critical code, tied to requirements
+- [Lean](products/lean.md) (in outline): as [Rocq](products/rocq.md): definitions, theorems and machine-checked proofs
+- [libFuzzer](products/libfuzzer.md) (in outline): as [AFL++](products/afl.md): a folder of inputs worth keeping and a file for each crash
+- [nCode](products/ncode.md) (thinly): measured load histories, material fatigue data, and the predicted life computed from them
+- [Nessus](products/nessus.md) (in outline): for every machine scanned, every known vulnerability and configuration weakness found on it, with the evidence, and when each was first and last seen
+- [NI TestStand](products/ni-teststand.md) (in outline): the sequence of steps that tests a unit in production or qualification, and for every unit tested, each step's measurement, its limits and its verdict
+- [Nmap](products/nmap.md) (in outline): nothing between runs
+- [Nominal](products/nominal.md) (thinly): as [Sift](products/sift.md): test and operations data from hardware, by asset and run, with automated checks and their review
+- [NUnit](products/nunit.md) (in outline): tests of .NET code, and a report of each run
+- [OPAL-RT](products/opal-rt.md) (thinly): real-time simulations of electrical power systems and power electronics, and the tests run against them
+- [OpenC3 COSMOS](products/openc3-cosmos.md) (in outline): the definition of every command a piece of equipment accepts and every telemetry value it sends, with units, conversions and limits; the scripts th...
+- [OpenTAP](products/opentap.md) (in outline): test plans as files, the bench of instruments and devices they run against, and results sent to whichever stores are plugged in
+- [OpenText ALM](products/opentext-alm.md) (in outline): requirements, test plans, test sets with their runs, and defects, for large regulated organizations, with versioning, baselines, audit and signatures
+- [OSS-Fuzz](products/oss-fuzz.md) (in outline): for each of over a thousand open-source projects: its fuzz targets, the bugs the service has found, the input that reproduces each, the range of ch...
+- [Parasoft](products/parasoft.md) (thinly): findings from analysis of code, unit test results and coverage, gathered on a central server and reported against whichever standard a project must...
+- [Playwright](products/playwright.md) (well): tests that drive web applications in the three main browser engines, and for a failed test, a trace of everything that happened
+- [Polyspace](products/polyspace.md) (in outline): for each operation in C, C++ or Ada code that could fail at run time, whether it has been proven safe, proven faulty, or not decided; and the revie...
+- [PractiTest](products/practitest.md) (thinly): requirements, tests, test sets with their runs, and issues, in a hosted service
+- [promptfoo](products/promptfoo.md) (thinly): test cases for prompts and for applications built on language models, and a table of which passed for each prompt and each model
+- [pytest](products/pytest.md) (well): tests of Python code written as plain functions, and the outcome of each on each run
+- [qTest](products/qtest.md) (thinly): requirements (usually mirrored from Jira), test cases with versions and approval, test cycles and runs with logs, and defects
+- [Qualys](products/qualys.md) (thinly): as [Nessus](products/nessus.md): the known vulnerabilities and configuration weaknesses on each of an organization's machines, over time
+- [Questa](products/questa.md) (thinly): as [Xcelium](products/xcelium.md): simulation runs, logs, waveforms and coverage, with a test plan that can be loaded beside the coverage
+- [Rapita](products/rapita.md) (thinly): measurements taken from embedded software running on its real processor: how long each piece of code took, and which code ran
+- [Renovate](products/renovate.md) (in outline): as [Dependabot](products/dependabot.md): proposed upgrades of everything a repository depends on
+- [Robot Framework](products/robot-framework.md) (checked): test cases written as tables of keywords in plain text, and a complete record of each run: every keyword called, with its arguments, start time, du...
+- [Rocq](products/rocq.md) (in outline): definitions, statements and their proofs, written by people with machine help, and checked line by line by a small trusted program
+- [Selenium](products/selenium.md) (in outline): nothing of its own
+- [Semgrep](products/semgrep.md) (in outline): rules, each a pattern that looks like the code it should match, and the findings from running them
+- [Sift](products/sift.md) (thinly): high-rate telemetry from hardware under test or in operation, organized by asset and by run, with the rules it was checked against and the review o...
+- [Simcenter Testlab](products/simcenter-testlab.md) (thinly): noise, vibration and durability tests: the set-up, the measured signals and the analysis results, organized by kind of test
+- [Snyk](products/snyk.md) (in outline): the known vulnerabilities in everything a project depends on, plus findings in its own code, its container images and its infrastructure definitions
+- [SonarQube](products/sonarqube.md) (well): for each project and each analysis: issues in the code, measures such as test coverage and duplication, and whether the project passed its quality...
+- [SPARK](products/spark.md) (in outline): programs in a restricted form of the Ada language, with contracts on each subprogram, and for every check the tool attempts, whether it was proved
+- [Speedgoat](products/speedgoat.md) (thinly): nothing of its own
+- [SPIN](products/spin.md) (in outline): a model of concurrent processes that exchange messages, and the properties it must satisfy
+- [Synack](products/synack.md) (thinly): flaw reports from a vetted group of researchers, and a record of what those researchers actually tested and for how long
+- [SystemLink](products/systemlink.md) (in outline): every test station a company has, the software on each, the instruments in each with their calibration dates, and the results of every test those s...
+- [Tessy](products/tessy.md) (thinly): unit and integration tests of embedded C and C++, and the reasoning by which the test cases were chosen
+- [TestLink](products/testlink.md) (thinly): test cases with steps and versions, test plans, builds, and the result of each case on each build and platform, with simple requirement coverage
+- [TestRail](products/testrail.md) (well): a library of test cases, and runs of chosen cases with a result for each
+- [TLA+](products/tla.md) (in outline): a precise description of a design, usually of a concurrent or distributed system, and the properties it must always or eventually satisfy
+- [Tosca](products/tosca.md) (in outline): a model of an application's screens and interfaces, test cases assembled from that model without code, the test data they run over, and requirement...
+- [Trivy](products/trivy.md) (in outline): nothing between runs, beyond its downloaded database of known flaws
+- [Typhoon HIL](products/typhoon-hil.md) (in outline): models of power electronics and small grids, and automated tests of the controllers connected to them
+- [VCS](products/vcs.md) (thinly): as [Xcelium](products/xcelium.md): simulation runs of a chip design, with logs, waveforms and coverage
+- [Vector CANoe](products/vector-canoe.md) (in outline): the traffic on a vehicle's networks, the simulation of every control unit that is not present, and tests of the ones that are
+- [VectorCAST](products/vectorcast.md) (in outline): unit and integration tests of embedded C, C++ and Ada, the code coverage they achieved, and the reports a certifier asks for
+- [Veracode](products/veracode.md) (in outline): security flaws in applications, the policy each application must meet, whether it complies, and the mitigations proposed and approved for flaws tha...
+- [VeriStand](products/veristand.md) (thinly): the configuration of a real-time test rig: which simulation models run on it, which physical inputs and outputs connect to which model signals, wha...
+- [Wiz](products/wiz.md) (in outline): everything in an organization's cloud accounts (machines, storage, identities, network paths, software, secrets) as one connected graph, and the da...
+- [Xcelium](products/xcelium.md) (thinly): runs of a simulated chip design against tests, with logs, recorded signal waveforms and coverage
+- [Xray](products/xray.md) (in outline): tests, test plans and test executions as Jira issues, the result of each test in each execution, and for every requirement issue, whether its tests...
+- [ZAP](products/zap.md) (in outline): alerts about weaknesses in a web application, found by watching and probing it while it runs
+- [Zephyr (test management)](products/zephyr-test-management.md) (thinly): test cases, test cycles and executions, kept inside Jira (Scale and Squad) or beside it (Enterprise)
+
+## 11. Quality ([family file](families/11-quality.md))
+
+- [1factory](products/1factory.md) (in outline): every dimension and note on a drawing as a numbered characteristic with its tolerance, and every measurement taken of each characteristic on each part
+- [Archer](products/archer.md) (in outline): whatever a risk and compliance department configures
+- [Arena QMS](products/arena-qms.md) (thinly): corrective actions, nonconformances, complaints and audits, each linked to the items, bills of materials and changes held in the same system
+- [AssurX](products/assurx.md) (thinly): as the family
+- [AuditBoard](products/auditboard.md) (in outline): a company's risks, the controls meant to answer them, the tests of each control, the issues found, the plans to fix them, and the sign-offs of the...
+- [Beamex CMX](products/beamex-cmx.md) (thinly): every instrument position in a plant (a pressure or temperature transmitter at a named point in the process), the device installed there, and its c...
+- [Benchmark Gensuite](products/benchmark-gensuite.md) (thinly): as [Intelex](products/intelex.md): incidents, concerns, audits, compliance tasks, management of change, isolations, contractors, and sustainability figures,...
+- [ComplianceQuest](products/compliancequest.md) (thinly): as the family, as objects on the Salesforce platform
+- [Cority](products/cority.md) (thinly): as [Intelex](products/intelex.md), with its particular strength in occupational health: medical surveillance of employees, clinic visits, exposure measureme...
+- [Dot Compliance](products/dot-compliance.md) (thinly): as the family, for life sciences companies
+- [Drata](products/drata.md) (in outline): the state of a company's security controls, tested every day against the systems themselves, with the policies staff have acknowledged, the supplie...
+- [Enablon](products/enablon.md) (thinly): incidents and investigations; audits; legal obligations; emissions and waste figures; permits to work and isolations of equipment; and, for each ma...
+- [ETQ Reliance](products/etq-reliance.md) (thinly): as the family, across some forty applications on one platform: documents, corrective actions, nonconforming material, audits, complaints, suppliers...
+- [GAGEtrak](products/gagetrak.md) (thinly): every measuring instrument a factory owns: its identity, where it is and who has it, how often it must be calibrated, and the record of each calibr...
+- [Greenlight Guru](products/greenlight-guru.md) (in outline): a device maker's design controls (user needs, design inputs, design outputs, verification, validation), its risk file, its controlled documents and...
+- [Hyperproof](products/hyperproof.md) (thinly): compliance programs (one per framework), the controls in each, and the evidence that each control operates
+- [Ideagen Q-Pulse](products/ideagen-q-pulse.md) (thinly): controlled documents, corrective and preventive actions, audits, training and competence, and equipment
+- [IndySoft](products/indysoft.md) (thinly): as [GAGEtrak](products/gagetrak.md): instruments, schedules and calibration records, with tool management
+- [InfinityQS](products/infinityqs.md) (thinly): measurements from production lines across a whole company in one database with one structure: part, process and feature, with tags such as lot, shi...
+- [Intelex](products/intelex.md) (thinly): incidents and near misses, investigations, actions, audits and inspections, legal obligations and permits, training, documents, suppliers, and envi...
+- [Intellect](products/intellect.md) (thinly): as the family
+- [JMP](products/jmp.md) (in outline): data tables, and the scripts that reproduce each analysis made from them
+- [LogicGate](products/logicgate.md) (thinly): as [Archer](products/archer.md): risks, controls, issues, policies and supplier assessments, as record types a customer shapes without code
+- [MasterControl](products/mastercontrol.md) (thinly): the quality system of a drug, biotech or device maker (documents, training, deviations, corrective actions, audits, change control, suppliers), and...
+- [MET/CAL](products/met-cal.md) (thinly): calibration procedures as programs, and for each instrument calibrated, every test point with its reading, its tolerance, the standard it was compa...
+- [MetricStream](products/metricstream.md) (thinly): as [AuditBoard](products/auditboard.md) and [Archer](products/archer.md): risks, controls, tests, issues, policies, audits, and assessments of suppliers
+- [Minitab](products/minitab.md) (in outline): a project file of worksheets (columns of data), the analyses run on them and their graphs
+- [OneTrust](products/onetrust.md) (thinly): what personal data a company holds and why; the consent each visitor gave; requests from individuals to see or delete their data; assessments of th...
+- [Opcenter Quality](products/opcenter-quality.md) (thinly): the car industry's quality chain as linked data: the failure analysis of a design and its process, the control plan that follows from it, the inspe...
+- [Q-DAS](products/q-das.md) (in outline): measured characteristics of parts, in a text format that measuring machines of every make can write, and the statistical evaluation of them
+- [QT9](products/qt9.md) (thinly): as the family, in some twenty-five modules sold together at one price
+- [Qualer](products/qualer.md) (thinly): each piece of equipment a laboratory or plant owns, its service schedule, and each service event with its certificate
+- [Qualio](products/qualio.md) (thinly): the quality system of a small or growing life sciences company: documents, training, events, suppliers, design controls, changes
+- [SafetyCulture](products/safetyculture.md) (in outline): checklists, and every inspection done with one: each answer, with photos, notes, a signature, the time and the place, plus the actions raised from...
+- [SAP QM](products/sap-qm.md) (in outline): inspection lots, their results and the decision made on each; and quality notifications, which are its nonconformance and complaint records
+- [SigmaXL](products/sigmaxl.md) (thinly): nothing of its own
+- [SmartSolve](products/smartsolve.md) (thinly): as the family, for life sciences, with medical device makers its core: documents, training, nonconformances, corrective actions, complaints with re...
+- [Sphera](products/sphera.md) (thinly): hazard studies of plants; incidents; the safety data sheets a chemical maker must write for its own products; and the environmental footprint of pr...
+- [Statgraphics](products/statgraphics.md) (thinly): as [Minitab](products/minitab.md): data sheets and the analyses run on them
+- [TipQA](products/tipqa.md) (thinly): the quality records of aerospace and defense manufacturing: inspections at receiving, in process and final, first articles, nonconformances and the...
+- [TrackWise](products/trackwise.md) (in outline): the quality events of large drug makers: deviations, investigations, corrective actions, change controls, complaints, audits, and laboratory result...
+- [uniPoint](products/unipoint.md) (thinly): as the family, for small manufacturers: nonconformances, corrective actions, complaints, inspections, calibration, documents, training
+- [Vanta](products/vanta.md) (in outline): as [Drata](products/drata.md): security controls tested continuously against a company's own systems, with policies, people, suppliers and risks
+- [Veeva Vault QMS](products/veeva-vault-qms.md) (thinly): quality events of drug and device makers (deviations, complaints, laboratory investigations, corrective actions, change controls, audits, supplier...
+- [VelocityEHS](products/velocityehs.md) (thinly): a company's chemicals and the safety data sheet for each; incidents, inspections and actions; assessments of physical strain in jobs; and environme...
+- [WinSPC](products/winspc.md) (thinly): measurements collected at production stations, charted in real time against control limits
+- [ZenQMS](products/zenqms.md) (thinly): as the family, for life sciences: documents, training, issues (deviations and corrective actions), audits, change control
+
+## 12. Risk, safety, reliability ([family file](families/12-risk-safety-reliability.md))
+
+- [@RISK](products/at-risk.md) (in outline): a spreadsheet model in which some inputs are ranges with a shape, and the spread of results that follows
+- [ACAS](products/acas.md) (thinly): the results of scanning the department's networks for known weaknesses and wrong settings
+- [Active Risk Manager](products/active-risk-manager.md) (thinly): the risks and opportunities of a large programme or company, in one register across all its levels and contractors
+- [AdvoCATE](products/advocate.md) (thinly): as [ASCE](products/asce.md): safety arguments, joined here to the hazard log and the barrier diagrams they rest on
+- [APIS IQ-FMEA](products/apis-iq-fmea.md) (thinly): failure modes analyses of products and of manufacturing processes, built as a structure of elements, their functions and their failures
+- [ASCE](products/asce.md) (thinly): the argument that a system is safe enough to use: claims, the arguments that support each, the evidence, and the context and assumptions, drawn as...
+- [Astah GSN](products/astah-gsn.md) (thinly): as [ASCE](products/asce.md): an argument of goals, strategies, evidence, context and assumptions, in the notation called GSN
+- [BowTieXP](products/bowtiexp.md) (thinly): diagrams of one shape
+- [CAFTA](products/cafta.md) (thinly): the probabilistic risk model of a power plant: event trees for what can start an accident, fault trees for each system that should stop it, and a d...
+- [COMSPOC](products/comspoc.md) (thinly): orbits of objects with a realistic statement of their uncertainty, detected manoeuvres, and close approaches
+- [Crystal Ball](products/crystal-ball.md) (thinly): as [@RISK](products/at-risk.md): a spreadsheet model with uncertain inputs and the spread of its results
+- [Deltek Acumen Risk](products/deltek-acumen-risk.md) (thinly): a schedule with uncertainty on its tasks and risk events attached to them, and the range of finish dates and costs that results
+- [eMASS](products/emass.md) (in outline): the authorization of each information system in the department: what the system is, which security controls apply, how each is met, what the assess...
+- [IriusRisk](products/iriusrisk.md) (thinly): a threat model of a software system: its components and data flows, the threats to each, and the countermeasures with their state
+- [Isograph](products/isograph.md) (thinly): fault trees and event trees, failure modes analyses, predictions, block diagrams and state models; and in its second product, simulations of availa...
+- [Item Toolkit](products/item-toolkit.md) (thinly): predictions of failure rate by several handbooks, failure modes analyses, fault trees, block diagrams and state models, in one desktop program
+- [Kayhan Pathfinder](products/kayhan-pathfinder.md) (thinly): an operator's close-approach warnings, the avoidance manoeuvres considered for each, and what was agreed with the other operator
+- [LeoLabs](products/leolabs.md) (thinly): tracks of objects in low orbit, and warnings of close approaches
+- [medini analyze](products/medini-analyze.md) (thinly): the safety analyses of an electronic system, all tied to one model of its architecture: the hazard analysis, the safety goals and requirements, fau...
+- [Microsoft Threat Modeling Tool](products/microsoft-threat-modeling-tool.md) (in outline): a diagram of a system as processes, stores of data, outside parties, the flows between them and the boundaries of trust, with a list of threats for...
+- [NASA Debris Assessment Software](products/nasa-debris-assessment-software.md) (thinly): an assessment of one mission against NASA's standard for limiting orbital debris
+- [OWASP Threat Dragon](products/owasp-threat-dragon.md) (thinly): as the [Microsoft Threat Modeling Tool](products/microsoft-threat-modeling-tool.md): a diagram of a system with threats and mitigations attached to its elem...
+- [PHA-Pro](products/pha-pro.md) (thinly): the worksheets of a process hazard study: for each section of a plant and each deviation (no flow, more pressure, reverse flow), the causes, the co...
+- [Primavera Risk Analysis](products/primavera-risk-analysis.md) (in outline): a copy of a project's schedule in which each task's duration is a range, with a register of risk events tied to tasks, and the results of simulatin...
+- [RegScale](products/regscale.md) (thinly): as [eMASS](products/emass.md): controls, implementations, evidence, weaknesses and assessments
+- [ReliaSoft](products/reliasoft.md) (in outline): reliability work of every kind on one product: failure data and the curves fitted to it, test plans, block diagrams, fault trees, failure modes ana...
+- [Relyence](products/relyence.md) (thinly): failure modes analyses, failure reports, fault trees, predictions, block diagrams and life data, in one suite used through a browser
+- [RiskSpectrum](products/riskspectrum.md) (thinly): as [CAFTA](products/cafta.md): the probabilistic risk model of a plant
+- [RiskyProject](products/riskyproject.md) (thinly): as [Primavera Risk Analysis](products/primavera-risk-analysis.md): a schedule with uncertain tasks and risk events, a register, and simulated results
+- [Safran Risk](products/safran-risk.md) (thinly): as [Primavera Risk Analysis](products/primavera-risk-analysis.md): a schedule with ranges and risk events, and the simulated results
+- [SAPHIRE](products/saphire.md) (thinly): probabilistic risk models: event trees, fault trees, failure data, and the results with their uncertainty
+- [Sherlock](products/sherlock.md) (thinly): a prediction of how long a circuit board will last under heat cycles, vibration and shock
+- [Slingshot](products/slingshot.md) (thinly): tracks from its own network of telescopes, a database of launches and satellites, and messages between satellite operators about close approaches
+- [Space-Track](products/space-track.md) (in outline): the catalogue of tracked objects in orbit, the current orbit of each, predictions of decay, and for satellite operators, warnings of close approach...
+- [STIG Viewer](products/stig-viewer.md) (in outline): the department's configuration rules for a product (a "STIG": several hundred rules for one operating system or application), and for one machine,...
+- [Windchill Risk and Reliability](products/windchill-risk-and-reliability.md) (thinly): predictions, failure modes analyses, fault trees, block diagrams and failure reports
+- [Xacta](products/xacta.md) (thinly): as [eMASS](products/emass.md): a system's controls, how each is met, the evidence, the weaknesses and the authorization
+- [XSTAMPP](products/xstampp.md) (thinly): a hazard analysis by the method called STPA: the losses and hazards, a diagram of who controls what and what feedback returns, a table of control a...
+
+## 13. Operating and sustaining ([family file](families/13-operating-and-sustaining.md))
+
+- [AMOS](products/amos.md) (in outline): everything about keeping an airline's aircraft fit to fly: what is fitted to each aircraft, what must be done and when, what was done and who certi...
+- [Arbortext](products/arbortext.md) (thinly): service manuals and parts catalogues written as structured modules, with the illustrations made from the design models
+- [Aspen Mtell](products/aspen-mtell.md) (thinly): warnings that a machine in a process plant is heading for a failure, with the kind of failure and an estimate of the time left
+- [Atlas Space Operations](products/atlas-space-operations.md) (thinly): as [KSAT](products/ksat.md): contacts between customers' satellites and antennas
+- [Augury](products/augury.md) (thinly): the health of rotating machines (pumps, motors, fans, compressors) from sensors of vibration, temperature and magnetic field fixed to each one
+- [AVIATAR](products/aviatar.md) (thinly): the technical state of an airline's fleet: condition data from the aircraft, predictions of which component will fail, reliability figures, and the...
+- [AWS Ground Station](products/aws-ground-station.md) (thinly): reservations of antenna time ("contacts") for a customer's satellites, and the configuration of each: frequencies, tracking, and where the data goes
+- [Azure Monitor](products/azure-monitor.md) (thinly): as [CloudWatch](products/cloudwatch.md), for Microsoft's cloud: metrics, logs gathered into workspaces, traces of applications, and alerts
+- [balena](products/balena.md) (thinly): fleets of small computers in the field: each device, whether it is online, and which release of the software it runs
+- [C3 AI Reliability](products/c3-ai-reliability.md) (thinly): predictions of failure for an organization's equipment, with the evidence for each and the action taken
+- [CAMP](products/camp.md) (thinly): the maintenance status of business aircraft: every task of the maker's programme for each aircraft, when it was last done and when it is next due
+- [Cesium](products/cesium.md) (thinly): a scene on a 3D globe that changes with time: satellites and their orbits, aircraft, vehicles, terrain and buildings
+- [CloudWatch](products/cloudwatch.md) (in outline): metrics and logs from everything a customer runs in Amazon's cloud, and the alarms over them
+- [Cognitive Space](products/cognitive-space.md) (thinly): the schedule of a constellation: which satellite collects what and when, and which contacts carry the data down
+- [Datadog](products/datadog.md) (in outline): what a company's software and machines are doing: metrics, traces of requests, logs, and the monitors that watch them
+- [Dynamics 365 Field Service](products/dynamics-365-field-service.md) (thinly): as [Salesforce Field Service](products/salesforce-field-service.md): work orders, bookings, technicians and customers' assets
+- [Dynatrace](products/dynatrace.md) (thinly): as [Datadog](products/datadog.md), and a map, found automatically, of which service, process and machine depends on which
+- [EAGLE](products/eagle.md) (thinly): the logistics data of a defense system: for every item that can be maintained, the tasks it needs, how often, how long they take, the skills, tools...
+- [Elastic](products/elastic.md) (in outline): documents of any kind, as JSON, indexed so that any word or field can be searched: logs above all, and also security events, product catalogues and...
+- [eMaint](products/emaint.md) (thinly): work orders, assets, preventive schedules and spare parts
+- [Fiix](products/fiix.md) (thinly): a plant's assets, work orders, preventive schedules and spare parts
+- [FireHydrant](products/firehydrant.md) (thinly): as [incident.io](products/incident-io.md): incidents with their roles, timeline, updates and follow-up actions; and a catalogue of services with their owners
+- [FrameMaker](products/framemaker.md) (thinly): long technical documents: books of thousands of pages with numbered sections, cross-references, tables, conditional text for product variants, and...
+- [Freshdesk](products/freshdesk.md) (thinly): as [Zendesk](products/zendesk.md): tickets with their conversation, state and clocks
+- [Front](products/front.md) (thinly): the mail that arrives at a team's shared address, with who has taken each message, the team's private comments on it, and whether it is done
+- [GE Vernova APM](products/ge-vernova-apm.md) (thinly): the health of the equipment in power plants, refineries and mines: a score for each asset, early warnings, inspection results, and the maintenance...
+- [GMV Hifly](products/gmv-hifly.md) (thinly): as [Kratos EPOCH](products/kratos-epoch.md): telemetry, commands, alarms and procedures for a fleet of satellites
+- [Grafana](products/grafana.md) (well): dashboards: panels, each with a query against some other store, and alert rules over the same queries
+- [Help Scout](products/help-scout.md) (thinly): as [Front](products/front.md): a shared mailbox with an owner and a state for each conversation, and a site of help articles
+- [Heretto](products/heretto.md) (thinly): as [Tridion Docs](products/tridion-docs.md): DITA topics with versions, review states and the publications that use them
+- [Hexagon EAM](products/hexagon-eam.md) (thinly): as [IBM Maximo](products/ibm-maximo.md): assets, work orders, preventive schedules and spares
+- [Honeycomb](products/honeycomb.md) (thinly): one wide record for each piece of work a service did: a request, with hundreds of fields about who asked, what ran, how long each part took and wha...
+- [Honeywell Forge](products/honeywell-forge.md) (thinly): depends on the product
+- [IBM Maximo](products/ibm-maximo.md) (in outline): every asset an organization must keep working (pumps, trains, substations, buildings, vehicles), where each is, its condition, and all the work pla...
+- [IFS Maintenix](products/ifs-maintenix.md) (thinly): as [AMOS](products/amos.md): the aircraft as fitted, the programme, tasks, defects and parts
+- [incident.io](products/incident-io.md) (thinly): each incident as it was handled in chat: who led, the updates, the decisions, the actions and the timeline
+- [Intercom](products/intercom.md) (thinly): conversations with customers inside a company's own website or application, and messages sent to them there
+- [Kratos EPOCH](products/kratos-epoch.md) (thinly): the telemetry and commanding of a fleet of satellites: the database of each satellite's values and commands, the telemetry received, alarms, comman...
+- [KSAT](products/ksat.md) (thinly): contacts between customers' satellites and its antennas
+- [L3Harris InControl](products/l3harris-incontrol.md) (thinly): as [Kratos EPOCH](products/kratos-epoch.md): telemetry, commands, alarms and procedures for satellites
+- [Leaf Space](products/leaf-space.md) (thinly): as [KSAT](products/ksat.md): contacts between customers' satellites and its antennas
+- [Limble](products/limble.md) (thinly): work orders, assets, preventive schedules and spare parts
+- [Loki](products/loki.md) (thinly): log lines, grouped into streams by a few labels
+- [MadCap Flare](products/madcap-flare.md) (thinly): a documentation project as a folder of topic files, with snippets and variables for reuse, conditions for variants, and targets that say what to pu...
+- [MaintainX](products/maintainx.md) (thinly): work orders and step-by-step procedures done on a phone, with the readings and photographs taken at each step, and a conversation attached to each...
+- [Major Tom](products/major-tom.md) (thinly): telemetry, commands and scheduled passes for small satellites
+- [Memfault](products/memfault.md) (thinly): what devices in customers' hands report: crashes with the state of memory at that moment, measurements such as battery life and connection quality,...
+- [Mender](products/mender.md) (thinly): every device in the field with the software it runs now; and each deployment of an update, with the result on every device
+- [New Relic](products/new-relic.md) (thinly): as [Datadog](products/datadog.md): metrics, traces, logs and alerts for running software
+- [OmegaPS](products/omegaps.md) (thinly): as [EAGLE](products/eagle.md): the logistics support analysis record of a defense system
+- [Open MCT](products/open-mct.md) (thinly): the displays that operators build: plots, tables, timelines and layouts, composed in a browser from telemetry points
+- [OpenTelemetry](products/opentelemetry.md) (in outline): nothing
+- [Opus Suite](products/opus-suite.md) (thinly): a model of how a fleet is supported: the items and their failure rates, the bases and depots, the repair times and transport times, the stock of sp...
+- [Oxygen XML](products/oxygen-xml.md) (thinly): nothing of its own
+- [PagerDuty](products/pagerduty.md) (in outline): who is on call for what and when; every alert that became an incident; who was notified, by what means, at what time; who acknowledged; and when it...
+- [Palantir Foundry](products/palantir-foundry.md) (in outline): copies of the data of an organization's other systems, joined; and above them a model of the organization in its own terms: objects such as an airc...
+- [Paligo](products/paligo.md) (thinly): documentation as reusable topics with variables, filters for variants, and translations
+- [Prometheus](products/prometheus.md) (well): numbers over time from running software and machines, each series named by a metric and a set of labels; and the alert rules over them
+- [Quantum Control](products/quantum-control.md) (thinly): the business of an aircraft parts dealer or repair shop: stock with the trace documents of each part, quotes, sales and repair orders, and the rele...
+- [Quindar](products/quindar.md) (thinly): as [Major Tom](products/major-tom.md): telemetry, commands, contacts and automation for a fleet of satellites
+- [Ramco Aviation](products/ramco-aviation.md) (thinly): as [AMOS](products/amos.md): the aircraft as fitted, the programme, tasks, defects and parts
+- [Rootly](products/rootly.md) (thinly): as [incident.io](products/incident-io.md): incidents handled in chat, with roles, timeline, updates and follow-up actions
+- [Rusada ENVISION](products/rusada-envision.md) (thinly): as [AMOS](products/amos.md): the aircraft as fitted, the programme, tasks, defects and parts, with flight operations added
+- [Salesforce Field Service](products/salesforce-field-service.md) (thinly): work orders, the appointments made for them, the technicians and their skills, and what was done on site
+- [Salesforce Service Cloud](products/salesforce-service-cloud.md) (thinly): as [Zendesk](products/zendesk.md): customers' cases, the conversation on each, and articles of knowledge
+- [SAP EAM](products/sap-eam.md) (thinly): as [IBM Maximo](products/ibm-maximo.md): assets, the problems reported on them, and the work planned and done
+- [SCOS-2000](products/scos-2000.md) (thinly): telemetry, commands and their verification for a spacecraft, driven by a mission database of fixed form
+- [Sentry](products/sentry.md) (in outline): the errors a running program throws: each with its stack trace, the events before it, the release, the user affected and the device
+- [ServiceMax](products/servicemax.md) (thinly): the equipment a maker has installed at its customers, and the service done on it: each unit with its location, version, contract and warranty; work...
+- [SLICwave](products/slicwave.md) (thinly): as [EAGLE](products/eagle.md): the logistics support analysis record of a defense system
+- [Splunk](products/splunk.md) (in outline): any text that machines write, indexed by time: logs of servers, applications, networks and security devices
+- [Statuspage](products/statuspage.md) (thinly): what a company tells its customers about the health of its service: the state of each component, each incident with its updates, and planned mainte...
+- [TRAX](products/trax.md) (thinly): as [AMOS](products/amos.md): the aircraft as fitted, the programme, tasks due and done, defects, and parts
+- [Traxxall](products/traxxall.md) (thinly): as [CAMP](products/camp.md): tasks due and done on business aircraft and helicopters, with parts stock
+- [Tridion Docs](products/tridion-docs.md) (thinly): a large company's product documentation as DITA topics: each topic with its versions, its translations, its review state and every publication that...
+- [UpKeep](products/upkeep.md) (thinly): work orders, assets and spare parts
+- [Uptake](products/uptake.md) (thinly): predictions of failure for trucks and heavy equipment, from the data their own computers send
+- [Veryon](products/veryon.md) (thinly): for business aircraft, regional airlines and helicopters: maintenance due and done; a library of makers' manuals and regulations; and a base of pas...
+- [Yamcs](products/yamcs.md) (in outline): the definitions of a spacecraft's telemetry and commands; an archive of every value received; and the history of every command sent, with each stag...
+- [Zendesk](products/zendesk.md) (in outline): customers' requests and the conversation on each: who asked, who is handling it, its state, and how long it has waited
+
+## 14. People and access ([family file](families/14-people-and-access.md))
+
+- [15Five](products/15five.md) (thinly): a weekly written check-in from each person, the manager's reply, goals and reviews
+- [1Password](products/1password.md) (thinly): a person's or a team's passwords, keys and other secrets, in vaults shared with chosen people, with the history of each item
+- [360Learning](products/360learning.md) (thinly): courses written by a company's own experts, and the learners' questions and reactions on each step
+- [Absorb](products/absorb.md) (thinly): as [Cornerstone](products/cornerstone.md): courses, assignments and completions
+- [Active Directory](products/active-directory.md) (in outline): the users, computers and groups of an organization's own network, and the settings pushed to its computers
+- [Ashby](products/ashby.md) (thinly): as [Greenhouse](products/greenhouse.md): openings, candidates, stages, feedback and offers; with interview scheduling and reporting in the same product
+- [AWS IAM](products/aws-iam.md) (in outline): who and what may do which action on which resource in an Amazon cloud account: users, roles, and policies written as documents
+- [BambooHR](products/bamboohr.md) (thinly): a small or mid-sized company's employee records, time off, onboarding steps, signed documents and reviews
+- [Betterworks](products/betterworks.md) (thinly): goals for a whole company: each with an owner, measurable results, progress, and the goal above it that it serves
+- [BeyondTrust](products/beyondtrust.md) (thinly): as [CyberArk](products/cyberark.md): credentials of powerful accounts and recordings of their use
+- [Bitwarden](products/bitwarden.md) (thinly): as [1Password](products/1password.md): passwords and other secrets, in vaults and shared collections
+- [Canvas](products/canvas.md) (thinly): as [Moodle](products/moodle.md): courses, enrolments, assignments, submissions and grades
+- [ChartHop](products/charthop.md) (thinly): the organization chart, drawn live from the personnel system, with other data laid over it: pay, headcount plans, reviews
+- [ClearanceJobs](products/clearancejobs.md) (thinly): profiles of people who hold a United States security clearance, and openings that require one
+- [Cornerstone](products/cornerstone.md) (thinly): who must take which training by when, who has completed what, and which certificates expire when
+- [Culture Amp](products/culture-amp.md) (thinly): staff's answers to surveys about their work, with comparisons against thousands of other companies; and reviews and development plans
+- [CyberArk](products/cyberark.md) (thinly): the passwords and keys of an organization's most powerful accounts, who took each out and why, and recordings of what was done with them
+- [Dayforce](products/dayforce.md) (thinly): employee records, time worked and pay
+- [Deel](products/deel.md) (thinly): workers a company has in other countries, with their contracts, pay and compliance documents
+- [Degreed](products/degreed.md) (thinly): everything a person has learned from any source (courses, articles, videos, books), gathered into one profile of skills with ratings
+- [Deltek Time & Expense](products/deltek-time-and-expense.md) (thinly): each employee's hours by day and charge code, with their signature, their supervisor's approval, and every later change
+- [Docebo](products/docebo.md) (thinly): as [Cornerstone](products/cornerstone.md): courses, assignments and completions
+- [Door badge systems](products/door-badge-systems.md) (thinly): badge holders; which doors each may open and at what hours; and every reading of a badge at a door, granted or denied, with the time
+- [Duo](products/duo.md) (thinly): each user's enrolled devices, and every request to confirm a sign-in with its answer
+- [Eightfold](products/eightfold.md) (thinly): for each candidate and each employee, a profile of skills and of roles they could move into
+- [Float](products/float.md) (thinly): a team's schedule: each person's days, with blocks of time placed on projects
+- [Greenhouse](products/greenhouse.md) (thinly): openings, candidates, the stage each has reached, each interviewer's written assessment, and offers with their approvals
+- [HashiCorp Vault](products/hashicorp-vault.md) (in outline): secrets: passwords, keys and certificates, with versions; the policies that say which identity may read which; and a log of every request
+- [HiBob](products/hibob.md) (thinly): employee records, time off, reviews, pay planning and surveys for mid-sized companies
+- [HireVue](products/hirevue.md) (thinly): candidates' recorded answers to set interview questions, their results on assessments, and scores
+- [Hour Timesheet](products/hour-timesheet.md) (thinly): as [Deltek Time & Expense](products/deltek-time-and-expense.md): daily time by charge code with signatures and an audit trail
+- [iCIMS](products/icims.md) (thinly): as [Greenhouse](products/greenhouse.md): openings, candidates, stages and offers
+- [Indeed](products/indeed.md) (thinly): job postings gathered from everywhere, résumés, and employees' reviews of employers
+- [Kantata](products/kantata.md) (thinly): a consulting firm's projects, who is staffed on each, the hours and expenses charged, and the bills and margins that result
+- [Keycloak](products/keycloak.md) (thinly): users, groups, roles and the applications that rely on it for sign-in, divided into separate realms
+- [KnowBe4](products/knowbe4.md) (thinly): security awareness training and its completions; and the results of fake deceptive mail sent to staff as a test: who opened, who clicked, who repor...
+- [Lattice](products/lattice.md) (thinly): goals, notes of one-to-one meetings, feedback, reviews, surveys of how staff feel, and pay decisions
+- [Leapsome](products/leapsome.md) (thinly): as [Lattice](products/lattice.md): goals, reviews, surveys, learning and pay decisions
+- [Lever](products/lever.md) (thinly): as [Greenhouse](products/greenhouse.md): openings, candidates, stages, feedback and offers
+- [LinkedIn Learning](products/linkedin-learning.md) (thinly): a library of video courses, and who watched which
+- [LinkedIn Recruiter](products/linkedin-recruiter.md) (thinly): a recruiter's searches of the member base, the people saved to each project, and the messages sent to them
+- [Litmos](products/litmos.md) (thinly): as [Cornerstone](products/cornerstone.md): courses, assignments and completions
+- [Microsoft Entra ID](products/microsoft-entra-id.md) (in outline): an organization's identities in Microsoft's cloud: users, groups, devices, and the applications and programs that sign in; what each may reach; the...
+- [Moodle](products/moodle.md) (thinly): courses with their activities (assignments, quizzes, forums), who is enrolled in what role, what each student handed in, and the grades
+- [Okta](products/okta.md) (in outline): an organization's users and groups, the applications each may sign in to, the factors each has enrolled, and a log of every event
+- [Oracle HCM](products/oracle-hcm.md) (thinly): as [Workday](products/workday.md): employee records, pay, recruiting, learning and reviews
+- [Orgvue](products/orgvue.md) (thinly): an organization as data: positions, the people in them, their cost and what each does; and alternative designs of it
+- [Paycom](products/paycom.md) (thinly): employee records, time and pay for mid-sized employers
+- [Paylocity](products/paylocity.md) (thinly): employee records, time and pay for mid-sized employers
+- [Peakon](products/peakon.md) (thinly): staff's answers to short, frequent surveys, with their comments
+- [PeopleSoft](products/peoplesoft.md) (thinly): personnel, pay, accounts and, at universities, student records, on the organization's own servers
+- [Personio](products/personio.md) (thinly): employee records, recruiting, time off and pay for small and mid-sized European companies
+- [Ping Identity](products/ping-identity.md) (thinly): as [Okta](products/okta.md): users, the applications they may sign in to, and the trust set up between an organization and its partners
+- [Replicon](products/replicon.md) (thinly): time worked, by project and task, for billing clients and for meeting labour law
+- [Rippling](products/rippling.md) (thinly): one record of each employee from which pay, benefits, computers, application accounts and company cards are all driven
+- [Runn](products/runn.md) (thinly): people's allocation to projects, and the forecast of work and income that follows
+- [SailPoint](products/sailpoint.md) (thinly): who has what access across all of an organization's systems, gathered into one place; requests for access and their approvals; and the periodic rev...
+- [SAP SuccessFactors](products/sap-successfactors.md) (thinly): as [Workday](products/workday.md): employee records, with goals and reviews, learning, recruiting and pay planning
+- [Saviynt](products/saviynt.md) (thinly): as [SailPoint](products/sailpoint.md): who has what access, requests, reviews and conflicts of duties
+- [Smart cards](products/smart-cards.md) (thinly): a private key that never leaves the card, and certificates that say whose it is
+- [SmartRecruiters](products/smartrecruiters.md) (thinly): as [Greenhouse](products/greenhouse.md): openings, candidates, stages and offers
+- [Tempus Resource](products/tempus-resource.md) (thinly): who is allocated to which project for how much of their time, against how much time each person has
+- [UKG](products/ukg.md) (thinly): employee records and pay; and for people paid by the hour, their schedules, the times they clocked in and out, and the rules that turn those into pay
+- [Workday](products/workday.md) (in outline): a large organization's people: each worker, their position, job, manager, pay and benefits, with the organization's several structures; and, in the...
+- [Workday Learning](products/workday-learning.md) (thinly): as [Cornerstone](products/cornerstone.md): assignments, completions and certificates
+
+## 15. Money ([family file](families/15-money.md))
+
+- [ADP](products/adp.md) (thinly): who is paid what: each employee's pay, deductions, taxes withheld and benefits, each pay run, and the filings made to tax authorities
+- [Adyen](products/adyen.md) (thinly): as [Stripe](products/stripe.md): payments, refunds, disputes and payouts
+- [Aladdin](products/aladdin.md) (thinly): the holdings of investment managers, insurers and pension funds, and the risk of each portfolio under many imagined conditions
+- [AngelList](products/angellist.md) (thinly): investments in young companies made through pooled vehicles: who put in how much, into what, on what terms, and the paperwork of each vehicle
+- [Avalara](products/avalara.md) (thinly): the sales tax due on each transaction and why; exemption certificates from customers; and the returns filed
+- [AvidXchange](products/avidxchange.md) (thinly): as [Bill](products/bill.md): suppliers' invoices, their approvals and their payment
+- [Beancount](products/beancount.md) (thinly): as [Ledger](products/ledger.md): nothing of its own
+- [Bill](products/bill.md) (thinly): a small or mid-sized business's bills from suppliers and invoices to customers: each one captured, routed to approvers, paid or collected, and reco...
+- [BlackLine](products/blackline.md) (thinly): the closing of a company's books each period: a reconciliation for every account, the checklist of tasks, the journal entries proposed and approved...
+- [Brex](products/brex.md) (thinly): as [Ramp](products/ramp.md): a company's cards, spending, bills and travel
+- [Carta](products/carta.md) (thinly): who owns a private company: every share, option, warrant and convertible note, with its holder, class, date, price and vesting; the board approvals...
+- [Charles River](products/charles-river.md) (thinly): an investment manager's portfolios, the orders it wants to place, the trades done and the rules each portfolio must obey
+- [Datasite](products/datasite.md) (thinly): the documents a company shows to possible buyers or investors, in a numbered index; who may see which; who looked at what and for how long; and the...
+- [DATEV](products/datev.md) (thinly): the books, pay and tax returns of most small and mid-sized German businesses, kept for them by their tax advisers in the cooperative's software and...
+- [DocSend](products/docsend.md) (thinly): documents shared by a link, and for each link, who opened it, when, which pages they looked at and for how long
+- [Dynamics 365 Finance](products/dynamics-365-finance.md) (thinly): the accounts of a large company, in Microsoft's larger resource planning product
+- [Equifax](products/equifax.md) (thinly): as [Experian](products/experian.md): credit files on people and businesses
+- [Expensify](products/expensify.md) (thinly): as [SAP Concur](products/sap-concur.md): expense reports with receipts and approvals
+- [Experian](products/experian.md) (thinly): a file on each of several hundred million people, and on businesses: their loans and cards, whether each was paid on time, how much is owed, who ha...
+- [FICO](products/fico.md) (thinly): nothing of its own
+- [FloQast](products/floqast.md) (thinly): as [BlackLine](products/blackline.md): the checklist of the close and the reconciliations, with sign-offs
+- [FreshBooks](products/freshbooks.md) (thinly): a freelancer's or small service firm's invoices, tracked hours, expenses and payments
+- [GnuCash](products/gnucash.md) (thinly): a household's or small business's books, in one file
+- [Gusto](products/gusto.md) (thinly): as [ADP](products/adp.md): a small company's pay runs, tax filings, benefits and employee records
+- [hledger](products/hledger.md) (in outline): as [Ledger](products/ledger.md): nothing of its own
+- [Intralinks](products/intralinks.md) (thinly): as [Datasite](products/datasite.md): documents shared under control for a transaction, with a log of every view
+- [JAMIS Prime](products/jamis-prime.md) (thinly): as [Deltek Costpoint](products/deltek-costpoint.md): a United States government contractor's costs by contract and cost pool, timesheets, bills and accounts
+- [Kyriba](products/kyriba.md) (thinly): a large company's cash: the balance at every bank each day, the forecast of cash, payments on their way out, and its dealings in currencies and debt
+- [Ledger](products/ledger.md) (in outline): nothing
+- [Moody's](products/moody-s.md) (thinly): grades for bonds and for those who issue them: companies, cities and countries
+- [Navan](products/navan.md) (thinly): business trips booked, and the spending on them
+- [ONESOURCE](products/onesource.md) (thinly): a large company's taxes of every kind: the tax on income as estimated for the accounts and as filed, taxes on sales, prices charged between its own...
+- [OneStream](products/onestream.md) (thinly): a group's consolidated accounts, its budgets and forecasts, and its management reports
+- [Oracle Financials](products/oracle-financials.md) (thinly): the general ledger, money owed to suppliers and by customers, fixed assets and cash
+- [Paychex](products/paychex.md) (thinly): as [ADP](products/adp.md): employees' pay, withholdings and tax filings
+- [PayPal](products/paypal.md) (thinly): payments between people and to merchants, each party's balance, and disputes
+- [Plaid](products/plaid.md) (thinly): connections between applications and people's bank accounts, made with each person's consent
+- [Pulley](products/pulley.md) (thinly): as [Carta](products/carta.md): a young company's table of ownership, option grants and vesting
+- [QuickBooks](products/quickbooks.md) (in outline): a small business's books: invoices, bills, bank transactions, pay and reports
+- [Ramp](products/ramp.md) (thinly): a company's cards and what was spent on them, with receipts, bills paid and purchases requested
+- [S&P](products/s-and-p.md) (thinly): as [Moody's](products/moody-s.md): grades for bonds and issuers
+- [Sage Intacct](products/sage-intacct.md) (thinly): the accounts of a mid-sized organization, with several legal entities kept apart and added together
+- [SAP](products/sap.md) (in outline): the accounts of most of the world's large companies
+- [SAP Concur](products/sap-concur.md) (thinly): employees' travel bookings and expense reports: each expense with its receipt, the rule it was checked against, the approver and the reimbursement
+- [Square](products/square.md) (thinly): a small seller's sales, items, customers and payouts
+- [Stripe](products/stripe.md) (checked): a business's payments from its customers over the internet: each customer, each attempt to pay, each refund and dispute, subscriptions and invoices...
+- [Tally](products/tally.md) (thinly): the books, stock and tax records of a small business
+- [Tipalti](products/tipalti.md) (thinly): the people and companies a business pays, with each one's tax forms and bank details, and every payment to them
+- [TransUnion](products/transunion.md) (thinly): as [Experian](products/experian.md): credit files on people
+- [Trintech](products/trintech.md) (thinly): as [BlackLine](products/blackline.md): reconciliations, the close checklist and their sign-offs
+- [Vertex](products/vertex.md) (thinly): as [Avalara](products/avalara.md): the tax determined on each transaction, and the returns
+- [Wave](products/wave.md) (thinly): a very small business's invoices and books
+- [Workday Financials](products/workday-financials.md) (thinly): a company's accounts, on the same system and the same records as its employees
+- [Workiva](products/workiva.md) (thinly): the reports a company files and publishes (annual reports, sustainability reports), and the tests of its controls; with every figure in a document...
+- [Xero](products/xero.md) (thinly): as [QuickBooks](products/quickbooks.md): a small business's books
+
+## 16. Speech: documents, slides, spreadsheets, mail, chat, meetings ([family file](families/16-speech.md))
+
+- [Adobe Acrobat](products/adobe-acrobat.md) (well): a document as fixed pages that look the same everywhere, with optional comments, form fields and signatures
+- [Apple iWork](products/apple-iwork.md) (thinly): documents, spreadsheets and presentations, as the other office suites
+- [Atlassian Rovo](products/atlassian-rovo.md) (thinly): a graph of the work in Atlassian's tools and in tools connected to them: issues, pages, code changes, goals, teams and people, and the links among...
+- [BookStack](products/bookstack.md) (thinly): documentation arranged as shelves, books, chapters and pages
+- [Canva](products/canva.md) (thinly): designs made from templates: social posts, presentations, posters, videos, documents, simple sites
+- [ChatGPT](products/chatgpt.md) (in outline): a person's conversations with it, remembered facts about them, projects with files and standing instructions, and whatever its connections to other...
+- [Claude](products/anthropic-claude.md) (checked): conversations; in Claude Code, a complete transcript of every command run and file changed, plus instruction files and a folder of notes kept betwe...
+- [Coda](products/coda.md) (thinly): as [Notion](products/notion.md): documents that contain real tables, with views, formulas, buttons and automatic rules
+- [Confluence](products/confluence.md) (well): an organization's written knowledge as pages in spaces: how things are done, what was decided, what was said in meetings, what a product should do
+- [Coveo](products/coveo.md) (thinly): one index over an organization's content, with permissions, and a record of what people searched for and what they then did
+- [Discord](products/discord.md) (in outline): the conversation of a community: text channels, forum channels with tagged posts, and voice rooms
+- [Docusaurus](products/docusaurus.md) (thinly): a documentation website built from Markdown files kept in the product's code repository
+- [Element](products/element.md) (in outline): conversations in rooms that no single server owns
+- [Excalidraw](products/excalidraw.md) (in outline): a sketch: boxes, diamonds, arrows and text, drawn to look done by hand
+- [Excel](products/excel.md) (well): anything that fits a grid: lists, budgets, schedules, bills of materials, registers, models, and the calculations that connect them
+- [Fathom](products/fathom.md) (thinly): as [Otter](products/otter.md): recordings, transcripts and summaries of calls
+- [FigJam](products/figjam.md) (thinly): as [Miro](products/miro.md): sticky notes, shapes and connectors on an open canvas
+- [Figma](products/figma.md) (in outline): the design of a product's screens: frames, the components they are built from, the values (colours, spacing) those components use, and the comments...
+- [Fireflies](products/fireflies.md) (thinly): as [Otter](products/otter.md): transcripts, summaries and actions from meetings a recording participant joined
+- [Gamma](products/gamma.md) (thinly): presentations, documents and simple sites, generated from a prompt or pasted notes and then edited
+- [Gemini](products/google-gemini.md) (in outline): conversations; and, inside Google Workspace, whatever the person's mail, documents, spreadsheets, meetings and files hold
+- [GitBook](products/gitbook.md) (thinly): documentation, mostly for software products and their interfaces, written in an editor and optionally kept in step with Markdown files in a code re...
+- [Glean](products/glean.md) (in outline): an index of everything in an organization's tools (files, chats, wikis, trackers, customer records, code), with each item's permissions, and a grap...
+- [Gmail](products/gmail.md) (in outline): mail, as [Outlook](products/outlook.md)
+- [Google Docs](products/google-docs.md) (in outline): documents, written by several people in one copy
+- [Google Meet](products/google-meet.md) (thinly): as [Zoom](products/zoom.md): meetings, with a recording, a transcript and machine-written notes where switched on
+- [Google Sheets](products/google-sheets.md) (in outline): as [Excel](products/excel.md): anything that fits a grid, with the formulas that connect it
+- [Google Slides](products/google-slides.md) (thinly): as [PowerPoint](products/powerpoint.md): slides
+- [Google Workspace](products/google-workspace.md) (in outline): as [Microsoft 365](products/microsoft-365.md): an organization's mail, files, calendars, meetings and chat
+- [Granola](products/granola.md) (thinly): a person's own notes on each meeting, filled out afterwards from what was said
+- [Grok](products/grok.md) (thinly): a person's conversations with it
+- [Guru](products/guru.md) (in outline): an organization's answers as short cards, each with a person or group responsible for it and a date by which it must be confirmed again
+- [Keynote](products/keynote.md) (thinly): slides, as [PowerPoint](products/powerpoint.md)
+- [LaTeX](products/latex.md) (well): a document as plain text with marks for its structure, plus a separate file of the sources it cites
+- [Le Chat](products/le-chat.md) (thinly): a person's conversations, remembered facts, and what its connections to an organization's tools let it read
+- [LibreOffice](products/libreoffice.md) (in outline): documents, spreadsheets and presentations in the open OpenDocument format, and in the Microsoft formats
+- [LinkedIn](products/linkedin.md) (in outline): a billion people's own accounts of their working lives: positions with dates, skills, who they know; what they publish; and every company's page an...
+- [Loom](products/loom.md) (thinly): short recordings of a person's screen with their voice and face, each at a link, with a transcript, comments at moments in the video, and a record...
+- [Lucidspark](products/lucidspark.md) (thinly): as [Miro](products/miro.md)
+- [Markdown](products/markdown.md) (well): text with light marks for structure: `#` for a heading, `*` for emphasis, `-` for a list item, `[text](products/address)` for a link, and fenced blocks for...
+- [Mattermost](products/mattermost.md) (in outline): as [Slack](products/slack.md): channels, threads and private messages, on servers the organization runs itself
+- [MediaWiki](products/mediawiki.md) (well): pages of text, every past version of each, and beside each page a second page for discussing it
+- [Microsoft 365](products/microsoft-365.md) (in outline): nearly everything an organization says: its mail, files, chats, meetings, calendars and notebooks, for hundreds of millions of people
+- [Microsoft 365 Copilot](products/microsoft-365-copilot.md) (in outline): nothing of its own beyond its conversations
+- [Microsoft Copilot](products/microsoft-copilot.md) (in outline): in the consumer product, a person's conversations and remembered facts
+- [Microsoft Loop](products/microsoft-loop.md) (thinly): small live pieces of content (a table, a task list, a paragraph, a vote) and pages built from them
+- [Microsoft Teams](products/microsoft-teams.md) (in outline): chat in channels and in private, meetings with their recordings and transcripts, and the files shared in both
+- [Miro](products/miro.md) (in outline): boards without edges, holding sticky notes, shapes, lines, frames, pictures and embedded documents, placed by many people at once
+- [MkDocs](products/mkdocs.md) (thinly): a documentation website built from a folder of Markdown files and one configuration file
+- [Mural](products/mural.md) (thinly): as [Miro](products/miro.md): boards of sticky notes and shapes
+- [Notion](products/notion.md) (in outline): pages made of blocks, and databases whose rows are pages with typed properties
+- [Notion AI](products/notion-ai.md) (thinly): nothing of its own
+- [OneNote](products/onenote.md) (in outline): notebooks of free-form pages: typed notes, handwriting, pictures, clippings, recordings
+- [Onyx](products/onyx.md) (thinly): an index of an organization's tools, as [Glean](products/glean.md) keeps, held on the organization's own machines
+- [Otter](products/otter.md) (thinly): transcripts of meetings, with speakers named, a summary and a list of actions
+- [Outlook](products/outlook.md) (well): mail and its attachments, calendars and meeting invitations, contacts, and a person's own flags and categories
+- [Overleaf](products/overleaf.md) (thinly): [LaTeX](products/latex.md) projects in the browser, edited by several authors at once
+- [Pandoc](products/pandoc.md) (in outline): nothing
+- [Perplexity](products/perplexity.md) (in outline): a person's questions and its answers, each with the web pages it drew on; and collections of threads and files
+- [Pitch](products/pitch.md) (thinly): presentations built by a team together
+- [PowerPoint](products/powerpoint.md) (well): slides: the briefing, the status report, the design review package, the proposal
+- [Prezi](products/prezi.md) (thinly): a presentation laid out on one large canvas, with a path that zooms from the whole to a part and back
+- [Quarto](products/quarto.md) (thinly): documents in which the prose and the code that produces the numbers and figures are one file
+- [Read](products/read.md) (thinly): as [Otter](products/otter.md): transcripts and summaries of meetings, and by extension of mail and chat threads
+- [Read the Docs](products/read-the-docs.md) (thinly): the built documentation of some hundred thousand open-source projects, for every version and branch of each
+- [SharePoint](products/sharepoint.md) (in outline): an organization's files in libraries, its lists, and its internal web pages
+- [Signal](products/signal.md) (in outline): as little as possible, by design
+- [Sinequa](products/sinequa.md) (thinly): an index over the content of large, regulated organizations, in many languages, with permissions
+- [Slack](products/slack.md) (in outline): an organization's running conversation, in channels, threads and private messages, searchable back to the start on paid plans
+- [Slite](products/slite.md) (thinly): a team's knowledge base of documents
+- [Sphinx](products/sphinx.md) (in outline): documentation as text files with cross-references, built into a website, a PDF or other forms
+- [Stack Overflow for Teams](products/stack-overflow-for-teams.md) (in outline): questions, the answers given to each, which answer the asker accepted, and how others voted
+- [tl;dv](products/tl-dv.md) (thinly): as [Otter](products/otter.md): recordings, transcripts and notes of calls
+- [tldraw](products/tldraw.md) (thinly): a canvas of shapes, as a file of records an agent can read
+- [Typst](products/typst.md) (thinly): as [LaTeX](products/latex.md): a document as marked-up plain text
+- [Webex](products/webex.md) (thinly): as [Zoom](products/zoom.md): meetings, their recordings and transcripts, and a chat product with persistent spaces
+- [WhatsApp](products/whatsapp.md) (in outline): messages, voice notes, pictures and calls between phone numbers, in private chats and groups, kept on the participants' phones
+- [Whimsical](products/whimsical.md) (thinly): flowcharts, rough screen layouts, mind maps and short documents
+- [Word](products/word.md) (well): documents: specifications, contracts, procedures, proposals, reports, letters
+- [XWiki](products/xwiki.md) (thinly): wiki pages, and structured records attached to pages
+- [YouTube](products/youtube.md) (in outline): videos, each with an uploader, a date, a description, an automatic transcript and comments
+- [Zoom](products/zoom.md) (in outline): meetings: who was present and when, and where it was switched on, a recording, a transcript and a machine-written summary with next steps
+
+## 17. Personal ([family file](families/17-personal.md))
+
+- [Aider](products/aider.md) (thinly): nothing of its own beyond the conversation
+- [Anki](products/anki.md) (thinly): flashcards, and for every card the full history of how well the person knew it each time it came up
+- [Apple Notes](products/apple-notes.md) (thinly): notes, checklists, scans and sketches in folders, on a person's Apple devices
+- [Bear](products/bear.md) (thinly): notes written in Markdown, sorted by tags that can nest
+- [Calendly](products/calendly.md) (thinly): the kinds of meeting a person offers, the rules for when (hours, gaps between meetings, notice required), and the bookings made
+- [Cline](products/cline.md) (thinly): the tasks given to it, with every step, and a snapshot of the workspace at each step
+- [Craft](products/craft.md) (thinly): documents made of blocks, with pages nested inside pages, and a page for each day
+- [Evernote](products/evernote.md) (thinly): notes in notebooks with tags, pages clipped from the web, and scans with their text recognized
+- [Fantastical](products/fantastical.md) (thinly): nothing of its own
+- [Gemini CLI](products/gemini-cli.md) (thinly): the transcript of a session, files of standing instructions in the project and for the person, and saved checkpoints
+- [Google Calendar](products/google-calendar.md) (in outline): events with a time and a place, the people invited to each and what each answered, and whether a person is free or busy
+- [Google Keep](products/google-keep.md) (thinly): short notes and lists, like slips of coloured paper, with labels and reminders by time or place
+- [Goose](products/goose.md) (thinly): sessions, the person's configuration, and saved recipes for repeated jobs
+- [Harvest](products/harvest.md) (thinly): time and expenses by project, each project's budget, and the invoices made from them
+- [Hermes Agent](products/hermes-agent.md) (checked): sessions that can be resumed, the person's choice of model and provider, skills, and connections to messaging services
+- [Instapaper](products/instapaper.md) (thinly): articles saved to read later, stripped to their text, with the passages marked
+- [Joplin](products/joplin.md) (thinly): notes and to-dos in notebooks, written in Markdown
+- [Logseq](products/logseq.md) (thinly): as [Roam](products/roam.md): nested bullets, a page for each day, and links both ways
+- [Microsoft To Do](products/microsoft-to-do.md) (thinly): a person's task lists, kept in the same mailbox store as the tasks of [Outlook](products/outlook.md)
+- [Motion](products/motion.md) (thinly): a person's or a team's tasks with their deadlines, priorities and lengths
+- [NotebookLM](products/notebooklm.md) (thinly): notebooks, each a set of sources the person supplied (documents, pages, recordings), with the notes and summaries made from them
+- [Obsidian](products/obsidian.md) (checked): a person's notes, as Markdown files in an ordinary folder on their own disk
+- [OmniFocus](products/omnifocus.md) (thinly): actions in projects, with tags, a date before which each is hidden, a date due, and custom views
+- [OpenCode](products/opencode.md) (thinly): sessions, which can be shared by a link, and the person's configuration
+- [org-mode](products/org-mode.md) (in outline): outlines in plain text files, in which any heading can be a task with a state, dates, tags and properties
+- [Readwise](products/readwise.md) (thinly): the passages a person has marked in books, articles, documents and podcasts, each with where it came from
+- [Reclaim](products/reclaim.md) (thinly): the things a person wants time for (focused work, lunch, exercise, a weekly talk with each colleague) and the tasks waiting for a slot
+- [reMarkable](products/remarkable.md) (thinly): handwritten notebooks and marked-up documents
+- [Reminders](products/reminders.md) (thinly): lists of things to do, with a time or a place at which to be reminded
+- [RescueTime](products/rescuetime.md) (thinly): which program or website was in front of a person, minute by minute, sorted into kinds of activity
+- [Roam](products/roam.md) (thinly): notes as nested bullets, with a page for each day, and links in both directions between pages
+- [sharu](products/sharu.md) (checked): one person's own model of a project, as one ledger of statements of three kinds: `shall` (something is required), `will` (someone promises somethin...
+- [Sunsama](products/sunsama.md) (thinly): one day's plan: the tasks chosen for today, pulled from the person's other tools, each with an estimate of time
+- [Tana](products/tana.md) (thinly): nested bullets, any of which can be given a type
+- [Taskwarrior](products/taskwarrior.md) (thinly): tasks, kept on the person's own machine and worked from a command line
+- [Things](products/things.md) (thinly): tasks in projects and areas, for one person on Apple devices
+- [TickTick](products/ticktick.md) (thinly): as [Todoist](products/todoist.md): tasks with dates, lists and repeats
+- [todo.txt](products/todo-txt.md) (in outline): tasks, one to a line, in a text file named `todo.txt`
+- [Todoist](products/todoist.md) (thinly): tasks in projects, with dates, labels, priorities, repeats and comments
+- [Toggl](products/toggl.md) (thinly): entries of time: what a person worked on, from when to when, for which project and client
+- [Zotero](products/zotero.md) (in outline): a person's library of sources: each paper, book or page with its bibliographic details, the file itself, the person's marks and notes on it, and co...
+
+## 18. Integration and data ([family file](families/18-integration-and-data.md))
+
+- [3D_Evolution](products/3d-evolution.md) (thinly): a design model converted between programs' formats, repaired, or reduced
+- [Agent skills](products/agent-skills.md) (checked): how to do a kind of task
+- [Agent2Agent](products/agent2agent.md) (in outline): nothing
+- [AGENTS.md](products/agents-md.md) (checked): what an assistant should know before working in a folder: how to build and test, the conventions, what not to touch
+- [Airbyte](products/airbyte.md) (thinly): as [Fivetran](products/fivetran.md): connections that copy sources into a warehouse, with their state
+- [Airflow](products/airflow.md) (in outline): workflows written as Python programs, each a graph of tasks with a schedule; and every run of every task, with its state and log
+- [Alation](products/alation.md) (thinly): a catalogue of a company's tables, columns and reports, with descriptions and a mark of trust on each
+- [AllegroGraph](products/allegrograph.md) (thinly): a graph of three-part statements, with support for place and time
+- [Amazon Neptune](products/amazon-neptune.md) (thinly): a graph, kept as a managed service in Amazon's cloud
+- [Anark](products/anark.md) (thinly): technical data packages: documents that carry a 3D model with its dimensions, tolerances and notes, the bill of materials, and other data from the...
+- [Apache Jena](products/apache-jena.md) (thinly): graphs of three-part statements, in files or in its own store
+- [Asset Administration Shell](products/asset-administration-shell.md) (thinly): a standard digital description of any industrial asset: a machine, a component, a product
+- [Atlan](products/atlan.md) (thinly): as [Alation](products/alation.md): a catalogue of data with owners, descriptions and the line of descent down to the column
+- [Automation Anywhere](products/automation-anywhere.md) (thinly): as [UiPath](products/uipath.md): robots' scripts, their work queues, schedules and logs
+- [Azure Logic Apps](products/azure-logic-apps.md) (thinly): workflows of a trigger and actions across more than a thousand connected services, and for each run, the inputs and outputs of every step
+- [Basic Formal Ontology](products/basic-formal-ontology.md) (thinly): the most general kinds of thing, for other ontologies to build on
+- [BigQuery](products/bigquery.md) (checked): tables gathered for analysis, as in [Snowflake](products/snowflake.md)
+- [Blue Prism](products/blue-prism.md) (thinly): as [UiPath](products/uipath.md): robots' scripts, their work queues, schedules and logs
+- [Boomi](products/boomi.md) (thinly): integration processes drawn as flows, their connections to each system, and a history of every run
+- [CADfix](products/cadfix.md) (thinly): a design model translated, repaired and simplified for another use
+- [Cameo DataHub](products/cameo-datahub.md) (thinly): which requirement in a requirements tool corresponds to which element of the system model, with a mapping of their attributes and a direction of co...
+- [Celigo](products/celigo.md) (thinly): flows between a company's business applications, and their runs and errors
+- [Chroma](products/chroma.md) (thinly): as [Pinecone](products/pinecone.md): documents with their fingerprints and labels, in collections
+- [ClickHouse](products/clickhouse.md) (thinly): very large tables of events, stored column by column
+- [Collibra](products/collibra.md) (thinly): what a company's data means and who answers for it: a glossary of business terms, a dictionary of tables and columns, the owner and steward of each...
+- [Common Core Ontologies](products/common-core-ontologies.md) (checked): the middle-level kinds that most subjects need, built on the [Basic Formal Ontology](products/basic-formal-ontology.md): agents and organizations, artifacts...
+- [Cyc](products/cyc.md) (thinly): common sense, written down by hand: millions of statements about the everyday world in a language of logic
+- [Databricks](products/databricks.md) (in outline): a company's data as tables in open file formats in its own cloud storage, with the notebooks, jobs and learned models that work on them
+- [DataHub](products/datahub.md) (thinly): a graph of a company's data things (tables, dashboards, pipelines, people) with their descriptions, owners and line of descent
+- [dbt](products/dbt.md) (well): how every table in a warehouse is derived from others: each table as one query in one file, under version control, with tests and descriptions besi...
+- [Dublin Core](products/dublin-core.md) (in outline): fifteen words for describing any document or other resource: title, creator, subject, description, publisher, contributor, date, type, format, iden...
+- [DuckDB](products/duckdb.md) (in outline): tables in one file, or nothing at all: it can query data files where they lie
+- [EDI networks](products/edi-networks.md) (thinly): documents in transit between trading partners (orders, acknowledgements, shipping notices, invoices), each partner's mailbox, and the mappings betw...
+- [Elasticsearch](products/elasticsearch.md) (in outline): documents indexed for search
+- [Elysium](products/elysium.md) (thinly): a design model translated from one program's format to another's, with a report that proves the translation
+- [Exalate](products/exalate.md) (thinly): the synchronization of issues between two trackers, which may belong to two companies
+- [FIBO](products/fibo.md) (thinly): the vocabulary of finance: legal entities, contracts, securities, loans, derivatives
+- [Fivetran](products/fivetran.md) (thinly): connectors, each copying one source (a business application or a database) into a warehouse, with the state and schedule of each sync
+- [GraphDB](products/graphdb.md) (thinly): a graph of three-part statements, with the statements that follow from its rules worked out and stored as data arrives
+- [Graphiti](products/graphiti.md) (thinly): what an assistant has learned from conversations and documents, as a graph of facts, each with the time it held true
+- [HOOPS Exchange](products/hoops-exchange.md) (thinly): nothing
+- [IBM MQ](products/ibm-mq.md) (thinly): messages in queues between a company's systems, each delivered once and once only
+- [Immuta](products/immuta.md) (thinly): rules for who may see which data, written once in plain terms, and a record of every query made under them
+- [Industrial Ontologies Foundry](products/industrial-ontologies-foundry.md) (thinly): shared vocabulary for manufacturing, built on the [Basic Formal Ontology](products/basic-formal-ontology.md): a core, and parts for supply chain, maintenanc...
+- [Informatica](products/informatica.md) (thinly): mappings that move and reshape data between systems, rules for data quality, a catalogue of data, and master records (see...
+- [Informatica MDM](products/informatica-mdm.md) (thinly): the one agreed record of each customer, supplier, product or site, with every source record that was matched to it
+- [ISO 15926](products/iso-15926.md) (thinly): a data model and a library of reference terms for process plants, made so that the data about a plant can pass from the companies that design and b...
+- [Istari Digital](products/istari-digital.md) (thinly): engineering models and files from many tools, and who may see which part of each
+- [Jitterbit](products/jitterbit.md) (thinly): integration flows, interfaces, and exchanges of standard business documents with partners
+- [Kafka](products/kafka.md) (well): streams of messages, each stream an ordered log that is only ever added to; and for each group of readers, how far it has read
+- [KQML and FIPA ACL](products/kqml-and-fipa-acl.md) (in outline): nothing
+- [LangChain](products/langchain.md) (in outline): in the libraries, nothing of their own
+- [LlamaIndex](products/llamaindex.md) (thinly): nothing of its own
+- [Make](products/make.md) (thinly): as [Zapier](products/zapier.md): scenarios of a trigger and actions across applications, with the history of runs
+- [Matillion](products/matillion.md) (thinly): pipelines that load data into a cloud warehouse and reshape it there, drawn on a canvas
+- [Microsoft Fabric](products/microsoft-fabric.md) (thinly): one store of data for a whole organization, in an open table format, with the pipelines, warehouses, notebooks and reports that work on it
+- [Microsoft Purview](products/microsoft-purview.md) (thinly): two things under one name
+- [Milvus](products/milvus.md) (thinly): as [Pinecone](products/pinecone.md): fingerprints with attached fields
+- [Model Context Protocol](products/model-context-protocol.md) (checked): nothing
+- [MongoDB](products/mongodb.md) (thinly): documents shaped like JSON, in collections, for any application
+- [MuleSoft](products/mulesoft.md) (thinly): a company's interfaces: each one's definition, who may call it, the flows behind it, and how it is used
+- [MySQL](products/mysql.md) (in outline): the tables behind a large share of websites and web applications
+- [n8n](products/n8n.md) (in outline): workflows as graphs of nodes, the stored credentials they use, and a log of executions
+- [NATS](products/nats.md) (thinly): by default nothing: messages pass to whoever is listening and are gone
+- [Neo4j](products/neo4j.md) (in outline): things and the relations between them, as nodes and directed links, each with a kind and with properties of its own
+- [NiFi](products/nifi.md) (thinly): flows of data between systems, drawn as processors joined by queues; and for every piece of data that passed, its full history
+- [openCAESAR](products/opencaesar.md) (thinly): a description of a system written in vocabularies that have exact logical meaning, kept as text files under version control
+- [OpenMBEE](products/openmbee.md) (thinly): the elements of a system model, kept in a server with versions and branches, and documents built from them
+- [OpsHub](products/opshub.md) (thinly): as [Planview Hub](products/planview-hub.md): two-way synchronization of items between trackers, requirements tools, test tools and service desks
+- [Oracle Database](products/oracle-database.md) (in outline): the tables behind a large share of the world's business systems
+- [OSLC Connect](products/oslc-connect.md) (thinly): links from items in one vendor's tool to items in another's: an issue in a tracker to a requirement or a test in an engineering suite
+- [pgvector](products/pgvector.md) (in outline): fingerprints as a column in an ordinary table
+- [Pinecone](products/pinecone.md) (thinly): numerical fingerprints of pieces of text or other content, each with an identifier and some labels
+- [Planview Hub](products/planview-hub.md) (thinly): the synchronization of work items between trackers, requirements tools, test tools and service desks: defects, stories, requirements, tickets, with...
+- [PostgreSQL](products/postgresql.md) (well): tables, for any application
+- [Power Automate Desktop](products/power-automate-desktop.md) (thinly): flows that click and type in desktop programs and web pages, recorded or assembled from actions
+- [Profisee](products/profisee.md) (thinly): as [Informatica MDM](products/informatica-mdm.md): agreed records and the source records matched to them
+- [PROSTEP OpenPDM](products/prostep-openpdm.md) (thinly): mappings between the product structures and documents of different product data and resource planning systems, and the state of each transfer
+- [Protégé](products/protege.md) (in outline): an ontology: classes, the properties that relate them, individuals, and the logical statements that define them
+- [PROV-O](products/prov-o.md) (checked): a vocabulary for saying where a thing came from
+- [Qdrant](products/qdrant.md) (thinly): as [Pinecone](products/pinecone.md): points, each a fingerprint with a small JSON record attached
+- [QUDT](products/qudt.md) (thinly): units of measure and kinds of quantity, each with a web address of its own, and the factors for converting between them
+- [RabbitMQ](products/rabbitmq.md) (in outline): messages waiting in queues, and the rules that route each published message to queues
+- [RDFox](products/rdfox.md) (thinly): a graph of three-part statements held in memory, with everything that follows from its rules
+- [Redshift](products/redshift.md) (thinly): tables gathered for analysis, as in [Snowflake](products/snowflake.md)
+- [Reltio](products/reltio.md) (thinly): as [Informatica MDM](products/informatica-mdm.md): agreed records of customers, products and other entities, and the links among them
+- [SAP Integration Suite](products/sap-integration-suite.md) (thinly): integration flows between SAP's products and others, interfaces, and the messages processed
+- [SAP Master Data Governance](products/sap-master-data-governance.md) (thinly): the central records of materials, business partners and accounts, and every request to create or change one
+- [SBE Vision](products/sbe-vision.md) (thinly): mappings between the data of system modelling tools, product data systems, requirements tools and software trackers, and the state of each synchron...
+- [schema.org](products/schema-org.md) (checked): a shared vocabulary for describing things on web pages so that programs can read them: products, events, people, organizations, recipes, reviews
+- [Seeq](products/seeq.md) (thinly): engineers' analyses of plant measurements over time: the conditions they searched for, the periods found, the calculations, and the reports
+- [SKOS](products/skos.md) (thinly): lists of terms: thesauri, classifications, code lists
+- [Smartfacts](products/smartfacts.md) (thinly): copies of models from several modelling tools, shown in one web portal, with links between their elements and review comments
+- [SnapLogic](products/snaplogic.md) (thinly): pipelines assembled in a browser from ready-made connectors, and the history of their runs
+- [SNOMED CT](products/snomed-ct.md) (thinly): the terms of clinical medicine: more than three hundred thousand concepts for findings, procedures, body parts, substances and organisms, each with...
+- [Snowflake](products/snowflake.md) (in outline): a company's data gathered for analysis: tables copied from its other systems, and tables derived from those
+- [SQL Server](products/sql-server.md) (in outline): the tables behind most business software written for Windows, and many shop floor and quality systems
+- [Stardog](products/stardog.md) (thinly): a graph of three-part statements with the vocabulary that gives them meaning; and mappings that make other databases appear as part of that graph
+- [Stibo](products/stibo.md) (thinly): the agreed record of each product a company sells: its attributes, pictures, classifications and descriptions for each sales channel
+- [Syndeia](products/syndeia.md) (in outline): links between items that live in different engineering tools: a block in a system model and a part in the product data system, a requirement and a...
+- [Talend](products/talend.md) (thinly): jobs that extract, reshape and load data, and rules for data quality
+- [Teradata](products/teradata.md) (thinly): the data warehouse of a very large company
+- [TerminusDB](products/terminusdb.md) (thinly): documents that link into a graph, under a schema, with every change kept
+- [TIBCO](products/tibco.md) (thinly): messages in transit between a large company's systems, and the integration processes that route and reshape them
+- [TigerGraph](products/tigergraph.md) (thinly): very large graphs spread over many machines
+- [TopBraid](products/topbraid.md) (thinly): a company's vocabularies, ontologies, reference lists and glossaries, with versions and approvals, all held as one graph
+- [TransMagic](products/transmagic.md) (thinly): a design model opened from one format, repaired, and saved in another
+- [Tray](products/tray.md) (thinly): workflows across applications, with their runs
+- [TypeDB](products/typedb.md) (thinly): entities, relations and attributes under a strict system of types
+- [UiPath](products/uipath.md) (in outline): scripts that work other programs' screens as a person would; a queue of items for the robots to work; schedules; stored passwords; and logs of ever...
+- [Violet Labs](products/violet-labs.md) (thinly): one joined view of a hardware product's data, drawn live from the design programs, the product data system, the resource planning system, the requi...
+- [Weaviate](products/weaviate.md) (thinly): as [Pinecone](products/pinecone.md): objects with properties and a fingerprint for each
+- [webMethods](products/webmethods.md) (thinly): integration services, interfaces and exchanges of documents with trading partners
+- [Wikidata](products/wikidata.md) (checked): statements about more than a hundred million things: people, places, works, species, companies, concepts
+- [Workato](products/workato.md) (thinly): "recipes": a trigger in one application and the actions that follow in others, with the history of each run
+- [XPLM](products/xplm.md) (thinly): the connection between a product data system and the programs engineers author in: mechanical and electronic design programs, software trackers, an...
+- [Zapier](products/zapier.md) (in outline): "Zaps": when this happens in one application, do that in another
+
+## 19. Rules and records between organizations ([family file](families/19-rules-and-records-between-organizations.md))
+
+- [ASSIST](products/assist.md) (thinly): the department's own standards, specifications and handbooks, the descriptions of the data items a contract may demand, and lists of products quali...
+- [Aviation Safety Reporting System](products/aviation-safety-reporting-system.md) (in outline): voluntary reports by pilots, controllers, mechanics and cabin crew of incidents and mistakes, including their own: more than a million of them
+- [CMMC assessors](products/cmmc-assessors.md) (thinly): which companies have been assessed as protecting defense information, at which of three levels, by which authorized assessment organization, until...
+- [CMMI appraisals](products/cmmi-appraisals.md) (thinly): the result of an appraisal of how an organization develops products or delivers services: a maturity level from 1 to 5 for a stated part of the org...
+- [Court filing systems](products/court-filing-systems.md) (thinly): the docket of each case: every document filed by each side and by the court, in order, numbered and dated
+- [CPARS](products/cpars.md) (in outline): the customer's written evaluation of a contractor on each contract, with ratings for quality, schedule, cost control, management and other areas, a...
+- [CVE and the National Vulnerability Database](products/cve-and-the-national-vulnerability-database.md) (checked): a single agreed name for each publicly known weakness, and for each name, a description, a severity score, the products affected and links to fixes
+- [DTIC](products/dtic.md) (thinly): the technical reports of research and development paid for by the defense department, back to the 1940s
+- [EDGAR](products/edgar.md) (in outline): everything public companies must tell investors: yearly and quarterly reports, reports of major events, statements of who owns what, and the docume...
+- [FAA licensing and certification systems](products/faa-licensing-and-certification-systems.md) (thinly): what the agency has approved and whom it has licensed: aircraft designs and the changes to them, each aircraft's registration, mechanics and pilots...
+- [FCC licensing systems](products/fcc-licensing-systems.md) (thinly): who may transmit on which frequency, where, at what power: licences for radio services, for satellites and earth stations, experimental licences, a...
+- [FDA adverse event and recall databases](products/fda-adverse-event-and-recall-databases.md) (checked): reports of harm from drugs and medical devices, sent in by makers, clinicians and patients; and recalls, with the reason and the class of seriousness
+- [FedRAMP](products/fedramp.md) (thinly): which cloud services have been authorized for use by federal agencies, at which level of sensitivity, assessed by which independent organization
+- [FPDS](products/fpds.md) (thinly): every federal contract action above a small threshold: who bought, from whom, what kind of thing, for how much, under what type of contract, and ho...
+- [Grants.gov](products/grants-gov.md) (thinly): the federal government's funding opportunities for grants, and applications to them
+- [ITU filings](products/itu-filings.md) (thinly): the world's register of frequency assignments, and the filings by which a satellite network earns a place in it
+- [Known exploited vulnerabilities list](products/known-exploited-vulnerabilities-list.md) (checked): the weaknesses that attackers are known to be using now, out of the hundreds of thousands that have names
+- [Nadcap](products/nadcap.md) (thinly): which suppliers are accredited for which special processes: heat treatment, welding, chemical processing, coatings, non-destructive testing, compos...
+- [NASA lessons learned system](products/nasa-lessons-learned-system.md) (thinly): what NASA's projects learned the hard way: for each lesson, the event that drove it, the lesson, and a recommendation
+- [NASA Technical Reports Server](products/nasa-technical-reports-server.md) (checked): NASA's public technical output and that of its predecessor, back to 1915: reports, conference papers, journal articles, standards, images and videos
+- [NSPIRES](products/nspires.md) (thinly): NASA's announcements of research opportunities, the proposals submitted to them, and the reviews
+- [NTSB dockets](products/ntsb-dockets.md) (thinly): for each accident investigated: the factual reports of each specialist group, interview records, photographs, recorder data, the analysis, the find...
+- [OASIS supplier database](products/oasis-supplier-database.md) (thinly): which suppliers hold a certificate to the aerospace quality standards, issued by which certification body, for which sites and scope, until when; a...
+- [Patent office systems](products/patent-office-systems.md) (thinly): applications for patents, the exchange between each applicant and the examiner, the patents granted, who owns them, and whether the fees that keep...
+- [PIEE](products/piee.md) (in outline): one sign-in and many applications: the store of contract documents, invoices and acceptance, supplier risk scores ([SPRS](products/sprs.md)), solicitations,...
+- [Retraction Watch](products/retraction-watch.md) (thinly): scientific papers that have been retracted, corrected or flagged with a notice of concern: tens of thousands, each with the reasons
+- [SAM.gov](products/sam-gov.md) (in outline): who may do business with the federal government, who may not, and what the government is asking for: registrations of entities, exclusions, contrac...
+- [SBIR.gov](products/sbir-gov.md) (thinly): the United States programmes that fund research at small businesses: the agencies' topics, every past award with its abstract, and a registry of th...
+- [The FAR and DFARS](products/far-and-dfars.md) (checked): the rules by which the federal government buys, and the standard clauses that go into its contracts
+- [USAspending](products/usaspending.md) (checked): all federal spending: contracts, grants, loans and other payments, by agency, recipient, place and time
+- [Vehicle recall databases](products/vehicle-recall-databases.md) (checked): safety recalls of vehicles and equipment, the complaints of owners, the agency's investigations, and the makers' bulletins to their dealers
+
+## 20. Finding out: research, experiments, learning ([family file](families/20-finding-out.md))
+
+- [arXiv](products/arxiv.md) (checked): papers in physics, mathematics, computing, statistics and neighbouring fields, posted by their authors before or apart from any journal
+- [Benchling](products/benchling.md) (thinly): a biotechnology company's research: notebook entries, a registry of every biological thing it has made (each piece of DNA, cell line and protein),...
+- [Braintrust](products/braintrust.md) (thinly): experiments in which a set of test cases is run through an application and scored; logs of real use; and people's reviews
+- [ClearML](products/clearml.md) (thinly): as [MLflow](products/mlflow.md): runs with their settings, code and results; and queues of work waiting for machines
+- [ClinicalTrials.gov](products/clinicaltrials-gov.md) (checked): clinical studies, more than half a million: each with its sponsor, its design, what is given to whom, the outcomes it will measure and when, its st...
+- [Comet](products/comet.md) (thinly): as [MLflow](products/mlflow.md): runs, their measures and files, and a registry of models
+- [Consensus](products/consensus.md) (thinly): a research question, and the papers found that bear on it
+- [CVAT](products/cvat.md) (thinly): pictures and video with shapes drawn on them, tasks split into jobs, and each job's assignee and stage
+- [Deepnote](products/deepnote.md) (thinly): notebooks that several people edit at once, as they would a shared document
+- [Design-Expert](products/design-expert.md) (thinly): a designed experiment: the factors and their levels, the list of runs in random order, the measured responses, and the fitted model
+- [DOI](products/doi.md) (checked): a permanent name for a paper, a dataset or another object, and with it a record of what the object is
+- [Dotmatics](products/dotmatics.md) (thinly): the data of research in chemistry and biology: notebook entries, compounds, assay results, and the files of several well-known scientific programs...
+- [Dryad](products/dryad.md) (thinly): the data behind published papers, each set with a permanent identifier
+- [DVC](products/dvc.md) (thinly): versions of large data files and models, and the steps that turn one into another
+- [eLabFTW](products/elabftw.md) (thinly): experiments, written from templates, and a database of the laboratory's resources: reagents, samples, equipment and its bookings
+- [Elicit](products/elicit.md) (thinly): a question, the papers found for it, and a table with one row for each paper and one column for each thing the user wants to know of every paper
+- [Espacenet](products/espacenet.md) (thinly): patent documents from around the world, grouped into families (the same invention filed in several countries), with the legal status of each
+- [Figshare](products/figshare.md) (thinly): research outputs of any kind, each with a permanent identifier
+- [Google Patents](products/google-patents.md) (thinly): the full text of patents and applications from more than a hundred offices, with translations, citations, and events in each one's legal life
+- [Google Scholar](products/google-scholar.md) (in outline): an index of scholarly writing of every kind, with who cites what, the several versions of each paper, and authors' profiles
+- [GrowthBook](products/growthbook.md) (thinly): switches for features and the experiments run with them
+- [HELM](products/helm-benchmark.md) (thinly): the results of many language models on many tasks, each measured in several ways and not only for accuracy
+- [Hex](products/hex.md) (thinly): notebooks that mix SQL, Python and cells that need no code, worked on by a team and published as small applications
+- [Hugging Face Hub](products/hugging-face-hub.md) (checked): published models, datasets and small demonstration applications, more than a million of each of the first two
+- [IEEE Xplore](products/ieee-xplore.md) (thinly): the journals, conference papers and standards of the electrical and computing engineers' society: several million documents
+- [Jupyter](products/jupyter.md) (checked): a notebook: cells of text and of code, with the output each code cell gave when it last ran, in one file
+- [Kubeflow](products/kubeflow.md) (thinly): pipelines of machine learning work and each run of them, with what every step read and produced; notebooks; training jobs; searches over settings;...
+- [LabArchives](products/labarchives.md) (thinly): laboratory notebooks as pages of text and attached files, with every version of every entry
+- [Label Studio](products/label-studio.md) (thinly): projects of items to label, each annotator's labels on each item, labels proposed by a model, and the agreement between annotators
+- [Labelbox](products/labelbox.md) (thinly): data to be labelled, the labels by each annotator, the steps of review, and measures of quality
+- [LabVantage](products/labvantage.md) (thinly): as [LabWare](products/labware.md): samples, tests, results and approvals; with a notebook and step-by-step execution of test methods in the same product
+- [LabWare](products/labware.md) (thinly): the work of a testing laboratory: each sample as it is logged in, the tests assigned to it, each result with its limits, who entered it, who review...
+- [Langfuse](products/langfuse.md) (thinly): as [LangSmith](products/langsmith.md): traces, prompts in versions, test sets and scores, with cost and speed
+- [LangSmith](products/langsmith.md) (thinly): traces of what an application built on a language model did, step by step; sets of test cases; scores by code, by a model and by people; and versio...
+- [marimo](products/marimo.md) (thinly): a notebook stored as an ordinary Python program file
+- [Mathematica](products/mathematica.md) (thinly): notebooks of mathematics: input, output, text and graphics
+- [MATLAB live scripts](products/matlab-live-scripts.md) (thinly): a document that mixes MATLAB code, its output, formatted text and equations
+- [MLflow](products/mlflow.md) (thinly): runs of training: for each, the settings, the measures as they changed, the version of the code, who ran it and when, and the files it produced; an...
+- [Observable](products/observable.md) (thinly): notebooks of JavaScript in the browser, made above all for charts
+- [OpenAI Evals](products/openai-evals.md) (thinly): evaluations of language models: sets of test cases, the rule for grading each, and the results of runs
+- [Optimizely](products/optimizely.md) (thinly): experiments on a website or application: the variants, who was shown which, the measure aimed at, and the result
+- [Optuna](products/optuna.md) (checked): a "study": a search for the best settings of something, with every trial made, its settings, its result and its state
+- [ORCID](products/orcid.md) (checked): a permanent sixteen-digit identifier for each researcher, and under it their works, posts, education and funding
+- [OSF](products/osf.md) (checked): research projects with their files and contributors; and registrations
+- [PubMed](products/pubmed.md) (checked): citations and abstracts of the biomedical literature, nearly forty million, each indexed under a controlled vocabulary of subjects; with a companio...
+- [Python](products/python.md) (checked): nothing of its own
+- [R](products/r.md) (in outline): nothing of its own
+- [R Markdown](products/r-markdown.md) (thinly): a report as a text file: a header, prose in Markdown, and chunks of R code
+- [Roboflow](products/roboflow.md) (thinly): sets of pictures with their labels, in versions, and the vision models trained on them
+- [SageMaker](products/sagemaker.md) (thinly): notebooks, training jobs, experiments, pipelines, a registry of models, and the endpoints that serve them, in Amazon's cloud
+- [SAS](products/sas.md) (thinly): datasets, programs, and a log of every step
+- [Scale AI](products/scale-ai.md) (thinly): data sent in to be labelled, the labels, and their quality
+- [SciNote](products/scinote.md) (thinly): projects, the experiments in them, the tasks of each experiment with their protocol as steps to tick off, the results, and inventories
+- [Scopus](products/scopus.md) (thinly): as [Web of Science](products/web-of-science.md): a curated index of journals and their citations, with profiles of authors and institutions
+- [Semantic Scholar](products/semantic-scholar.md) (checked): some two hundred million papers with their abstracts, authors and citations
+- [Signals Notebook](products/signals-notebook.md) (thinly): chemists' and biologists' experiments, with reactions drawn as structures and the table of quantities worked out from the drawing
+- [SPSS](products/spss.md) (thinly): datasets with labels, the commands run on them, and a viewer of the output
+- [Stan](products/stan.md) (thinly): a statistical model written out as a program: the data, the unknown quantities, and how each is believed to arise
+- [STARLIMS](products/starlims.md) (thinly): as [LabWare](products/labware.md): samples, tests, results and approvals
+- [Stata](products/stata.md) (thinly): datasets whose variables and values carry labels; scripts of commands; and logs
+- [Statsig](products/statsig.md) (thinly): switches for features, experiments, and for each a scorecard of how every tracked measure moved
+- [TensorBoard](products/tensorboard.md) (checked): nothing of its own
+- [Vertex AI](products/vertex-ai.md) (thinly): as [SageMaker](products/sagemaker.md), in Google's cloud: notebooks, training jobs, pipelines, experiments, a registry of models, endpoints, and a catalogue...
+- [Web of Science](products/web-of-science.md) (thinly): a citation index of a chosen set of journals, back to the 1960s
+- [Weights & Biases](products/weights-and-biases.md) (thinly): as [MLflow](products/mlflow.md): runs with their settings, measures and files; and versioned datasets and models with a graph of which run used and produced...
+- [Zenodo](products/zenodo.md) (checked): research outputs of any kind (data, software, reports, posters), each with a permanent identifier
